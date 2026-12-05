@@ -4,7 +4,7 @@ name: Sortrace
 website: "https://sortrace.com/"
 sector: ["ИИ-мониторинг сбора отходов на камерах (по сайту и посту)", "cleantech; компьютерное зрение для контроля сортировки отходов (термины по посту)"]
 organization_type: "не указано в собранных источниках (в посте: «small cleantech AI company in Sweden»; юридическая форма не указана)"
-founded: "2025 (по профилям The Hub и Funnelfeedr)"
+founded: "2025 (профили The Hub и Funnelfeedr, проверено в 2026)"
 headquarters: "Стокгольм, Швеция (по статье Tech.eu, 2026)"
 technologies: ["Python", "PyTorch", "TensorFlow", "TypeScript", "React", "Tailwind", "Radix/shadcn-style", "Git"]
 open_source:
@@ -81,6 +81,6 @@ Tech.eu в статье 2026 года называет Sortrace стокголь
 2. https://sortrace.com/careers — страница карьеры (проверено 10.11.2026).
 3. https://sortrace.com/about — страница о компании (проверено 10.11.2026).
 4. https://news.ycombinator.com/item?id=50384008 — пост компании (проверено 10.11.2026).
-5. https://tech.eu/2026/11/02/sortrace-lands-800k-to-improve-waste-sorting-with-ai-powered-analysis/ — статья Tech.eu, 02.11.2026 (проверено 05.12.2026).
-6. https://thehub.io/startups/sortrace-ab — профиль на The Hub (проверено 05.12.2026).
-7. https://funnelfeedr.com/en/company/se/sortrace-ab-5595134072 — профиль в базе Funnelfeedr (проверено 05.12.2026).
+5. https://tech.eu/2026/11/02/sortrace-lands-800k-to-improve-waste-sorting-with-ai-powered-analysis/ — независимая пресса: Tech.eu, 02.11.2026 (проверено 05.12.2026).
+6. https://thehub.io/startups/sortrace-ab — профиль (сторонняя база): The Hub (проверено 05.12.2026).
+7. https://funnelfeedr.com/en/company/se/sortrace-ab-5595134072 — профиль (сторонняя база): Funnelfeedr (проверено 05.12.2026).

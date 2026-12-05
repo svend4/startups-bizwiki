@@ -5,7 +5,7 @@ website: "https://livekit.com"
 sector: ["инфраструктура для голосовых и видеоагентов (WebRTC)"]
 organization_type: "не указано"
 founded: "2021 (по статье TechCrunch, 2025: год запуска открытого проекта LiveKit; год регистрации компании в статье не назван)"
-headquarters: "Сан-Франциско (адрес на сайте: 369 Sutter St, San Francisco, CA; по статье TechCrunch, 2025: Сан-Хосе, Калифорния, США)"
+headquarters: "Сан-Франциско (сайт компании, 2026); Сан-Хосе, Калифорния, США (TechCrunch, 2025); расхождение не разрешено"
 technologies: ["WebRTC", "Python", "Node.js", "SIP", "TTS, STT и LLM через шлюз вывода"]
 open_source:
   license: "не указано в собранных источниках (фреймворк открытый)"
@@ -22,7 +22,6 @@ sources:
   - {url: "https://news.ycombinator.com/item?id=50433727", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://livekit.com/customers", kind: "страница клиентов на сайте компании", accessed: "2026-11-10"}
   - {url: "https://livekit.com/about", kind: "страница «О компании» на сайте компании", accessed: "2026-11-10"}
-  - {url: "https://techcrunch.com/2025/04/10/livekits-tools-help-power-real-time-communications/", kind: "независимая пресса: TechCrunch (автор Kyle Wiggers), 2025-04-10", accessed: "2026-12-05"}
   - {url: "https://techcrunch.com/2025/04/10/livekits-tools-help-power-real-time-communications/", kind: "независимая пресса: TechCrunch (автор Kyle Wiggers), 2025-04-10", accessed: "2026-12-05"}
 verification: сайт
 unverified_claims: ["более 300 000 разработчиков и более 3 млрд звонков в год (со слов сайта)", "голосовой режим ChatGPT работает на LiveKit Cloud (со слов сайта)", "список клиентов без подтверждения от самих клиентов"]
@@ -78,4 +77,4 @@ last_verified: "2026-12-05"
 2. https://news.ycombinator.com/item?id=50433727 — пост компании (проверено 10.11.2026).
 3. https://livekit.com/customers — страница клиентов на сайте компании (проверено 10.11.2026; адрес по канонической ссылке в HTML страницы).
 4. https://livekit.com/about — страница «О компании» (проверено 10.11.2026; адрес по канонической ссылке в HTML страницы).
-5. https://techcrunch.com/2025/04/10/livekits-tools-help-power-real-time-communications/ — статья TechCrunch, 10.04.2025 (независимая пресса; проверено 05.12.2026).
+5. https://techcrunch.com/2025/04/10/livekits-tools-help-power-real-time-communications/ — независимая пресса: TechCrunch, 10.04.2025 (проверено 05.12.2026).

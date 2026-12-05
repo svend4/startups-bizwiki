@@ -27,7 +27,6 @@ sources:
   - {url: "https://news.ycombinator.com/item?id=50360244", kind: "пост компании на HN", accessed: "2026-11-22"}
   - {url: "https://coder.com/robots.txt", kind: "robots.txt сайта", accessed: "2026-11-22"}
   - {url: "https://research.contrary.com/company/coder", kind: "профиль (сторонняя база): Contrary Research, обновлён 2026-10-23", accessed: "2026-12-05"}
-  - {url: "https://research.contrary.com/company/coder", kind: "профиль (сторонняя база): Contrary Research, обновлён 2026-10-23", accessed: "2026-12-05"}
   - {url: "https://builtin.com/articles/new-startup-coder-moves-coding-cloud", kind: "независимая пресса: Built In Austin, 2018-12-04", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: ["100k+ звёзд на GitHub у OSS-продукта (в посте); «+100k» сообщества (на сайте)", "изолированные среды, управляемые политиками, повышают продуктивность и снижают облачные расходы и риски данных (в посте)", "SOC 2 Type II (в подвале сайта; отчёт не проверен)", "кейсы на сайте: оборонная организация США с 2 500+ разработчиками, Dropbox, Palantir, Discord (со слов компании)"]
@@ -65,7 +64,7 @@ last_verified: "2026-12-05"
 
 ## Пробелы
 
-Сайт указан в посте; в подвале сайта указано «© 2026 Coder Technologies», но юридическое лицо не проверено; поэтому статус проверки — частично. Реестр, репозитории и страница открытых вакансий не открывались; открытость восьми ролей не проверена. Файл robots.txt прочитан: в группе `User-agent: *` запрещён обход путей с utm-параметрами (`/*?utm=*`) и `/_variants/`; в отдельной группе AI-ботов (GPTBot, ClaudeBot и др.) повторено только правило с utm-параметрами. Сами эти пути не открывались: среди собранных текстов таких страниц нет. Основные страницы открыты. Вилки зарплат нигде не указаны; цена Premium не указана.
+Сайт указан в посте; в подвале сайта указано «© 2026 Coder Technologies», но юридическое лицо не проверено. Реестр, репозитории и страница открытых вакансий не открывались; открытость восьми ролей не проверена. Файл robots.txt прочитан: в группе `User-agent: *` запрещён обход путей с utm-параметрами (`/*?utm=*`) и `/_variants/`; в отдельной группе AI-ботов (GPTBot, ClaudeBot и др.) повторено только правило с utm-параметрами. Сами эти пути не открывались: среди собранных текстов таких страниц нет. Основные страницы открыты. Вилки зарплат нигде не указаны; цена Premium не указана.
 
 ## Источники
 
@@ -77,5 +76,5 @@ last_verified: "2026-12-05"
 6. https://coder.com/solutions/ai-governance — сайт, «Coder AI Governance».
 7. https://news.ycombinator.com/item?id=50360244 — пост компании на HN.
 8. https://coder.com/robots.txt — robots.txt сайта.
-9. https://research.contrary.com/company/coder — профиль в сторонней базе Contrary Research (обновлён в 2026 году): год основания и штаб-квартира.
-10. https://builtin.com/articles/new-startup-coder-moves-coding-cloud — независимая пресса: Built In Austin, 2018.
+9. https://research.contrary.com/company/coder — профиль (сторонняя база): Contrary Research (проверено 05.12.2026).
+10. https://builtin.com/articles/new-startup-coder-moves-coding-cloud — независимая пресса: Built In Austin, 04.12.2018 (проверено 05.12.2026).

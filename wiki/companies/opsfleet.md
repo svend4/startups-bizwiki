@@ -4,7 +4,7 @@ name: Opsfleet
 website: https://www.opsfleet.com/
 sector: ["ИИ, данные и DevOps: агентство услуг для технологических и корпоративных компаний (по сайту)", "облачные и ИИ-сервисы (по посту)"]
 organization_type: "сервисное агентство (по сайту: «AI, Data, and DevOps agency»); юридическая форма не указана"
-founded: "не указано на проверенных страницах сайта (в посте: 2015, не подтверждено)"
+founded: "не указано (сайт компании, 2026); 2015 (пост на HN, 2026; не подтверждено)"
 headquarters: "Тель-Авив, Израиль (по статье Ynetnews, 2026); точный адрес на проверенных страницах сайта не указан (по сайту: remote-first; в посте: REMOTE (EEA))"
 technologies: ["Python", "AWS Bedrock", "GCP Vertex AI", "Strands Agents", "LangChain", "Agno", "Deep Agents", "Google ADK", "Airflow", "Vector DBs", "Kubernetes", "Terraform", "Grafana", "Argo", "Elasticsearch", "MongoDB", "Datadog", "GitHub Actions"]
 open_source:

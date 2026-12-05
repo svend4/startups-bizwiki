@@ -4,8 +4,8 @@ name: PostHog
 website: "https://posthog.com"
 sector: ["продуктовая аналитика и связанные инструменты (Product Analytics, Session Replay, Error Tracking, Feature Flags, Experiments)"]
 organization_type: не указано
-founded: "2020 (по странице About: набор Y Combinator W20 и запуск MVP на Hacker News в 2020 году; по странице карьеры: два сооснователя; по профилю в справочнике Y Combinator, дата публикации не указана)"
-headquarters: "Сан-Франциско (по профилю в справочнике Y Combinator, поле «Location», дата публикации не указана; в посте: полностью удалённая команда)"
+founded: "2020 (сайт компании, страница About, 2026: набор Y Combinator W20 и запуск MVP на Hacker News в 2020 году; профиль Y Combinator Startup Directory, проверен в 2026: «Founded: 2020», дата публикации профиля не указана)"
+headquarters: "Сан-Франциско (профиль Y Combinator Startup Directory, поле «Location», проверен в 2026; дата публикации профиля не указана; штаб-квартирой прямо не названа; пост компании на HN, 2026: полностью удалённая команда)"
 technologies: []
 open_source:
   license: не указано
@@ -22,7 +22,6 @@ sources:
   - {url: "https://posthog.com/about", kind: "страница «About»", accessed: "2026-11-10"}
   - {url: "https://posthog.com/careers", kind: "страница карьеры", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50338907", kind: "пост компании на HN", accessed: "2026-11-10"}
-  - {url: "https://www.ycombinator.com/companies/posthog", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
   - {url: "https://www.ycombinator.com/companies/posthog", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: "сайт"
 unverified_claims: []
@@ -57,7 +56,7 @@ last_verified: "2026-12-05"
 
 ## Пробелы
 
-Стек, лицензия и репозиторий, инвесторы.
+Стек, лицензия и репозиторий, инвесторы. Сан-Франциско как местоположение компании указан только в поле «Location» профиля Y Combinator Startup Directory (дата публикации не указана); другими источниками это не подтверждено, и штаб-квартирой город прямо не назван.
 
 ## Источники
 
@@ -65,3 +64,4 @@ last_verified: "2026-12-05"
 2. https://posthog.com/about — страница About (проверено 10.11.2026).
 3. https://posthog.com/careers — страница карьеры (проверено 10.11.2026).
 4. https://news.ycombinator.com/item?id=50338907 — пост компании (проверено 10.11.2026).
+5. https://www.ycombinator.com/companies/posthog — профиль (сторонняя база): Y Combinator (Startup Directory) (проверено 05.12.2026).

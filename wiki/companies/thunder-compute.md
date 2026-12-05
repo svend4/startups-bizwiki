@@ -4,8 +4,8 @@ name: Thunder Compute
 website: https://www.thundercompute.com
 sector: ["облачная инфраструктура: GPU-инстансы для разработчиков (по сайту)", "GPU-песочницы для агентов, RL-задач и оценок (по сайту)"]
 organization_type: "не указано в собранных источниках (сайт описывает продукты и цены; юридическая форма не названа)"
-founded: "2022 (по профилю в каталоге Y Combinator Startup Directory)"
-headquarters: "офис в Сан-Франциско, Калифорния (по сайту, страница карьеры; по профилю в каталоге Y Combinator Startup Directory)"
+founded: "2022 (профиль в каталоге Y Combinator Startup Directory, проверен в 2026: «Founded: 2022»; данные профиля заполняет сама компания; на сайте год не указан)"
+headquarters: "офис в Сан-Франциско, Калифорния (сайт компании, страница карьеры, 2026; профиль в каталоге Y Combinator Startup Directory, проверен в 2026: «Location: San Francisco»)"
 technologies: ["C++ (в посте)", "CUDA", "Python SDK", "REST API", "MCP-сервер", "CLI", "расширение для VS Code", "Ubuntu-микровиртуальные машины"]
 open_source:
   license: не указано
@@ -25,7 +25,6 @@ sources:
   - {url: "https://www.thundercompute.com/products/instances", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://www.thundercompute.com/products/sandboxes", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50340438", kind: "пост компании на HN", accessed: "2026-11-22"}
-  - {url: "https://www.ycombinator.com/companies/thunder-compute", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
   - {url: "https://www.ycombinator.com/companies/thunder-compute", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: частично
 unverified_claims: ["в посте: участник YC S24", "в посте: сумма Series A «$17.5M+» (блог: $13 млн)", "в посте: $3.3M в бонусном пуле", "в посте: Brian — CTO компании", "в посте: системное ПО написали «с нуля»", "со слов соучредителя в блоге: более 10 000 пользователей запускали нагрузки на виртуализированных GPU", "блог: более $200 млрд простаивающих мощностей; загрузка GPU 5% по Cast AI (внешние данные)", "сайт: инстансы до 68% дешевле AWS; «самые конкурентные» цены на песочницы (сравнение компании)"]
@@ -67,7 +66,7 @@ last_verified: "2026-12-05"
 
 ## Пробелы
 
-Юрлицо и регистрационный номер не найдены. Раунд и инвесторы проверены только по блогу; SiliconANGLE и вакансия на Ashby не открывались. Независимого второго источника (реестр, пресса) нет: проверка «частично». Сумма раунда в блоге и посте расходится.
+Юрлицо и регистрационный номер не найдены. Раунд и инвесторы проверены только по блогу; SiliconANGLE и вакансия на Ashby не открывались. Независимого второго источника (реестр, пресса) нет; год основания и местоположение подтверждены профилем в каталоге Y Combinator, который заполняет сама компания: проверка «частично». Сумма раунда в блоге и посте расходится.
 
 ## Источники
 
@@ -78,4 +77,4 @@ last_verified: "2026-12-05"
 5. https://www.thundercompute.com/products/instances — инстансы (проверено 22.11.2026).
 6. https://www.thundercompute.com/products/sandboxes — песочницы (проверено 22.11.2026).
 7. https://news.ycombinator.com/item?id=50340438 — пост на HN (проверено 22.11.2026).
-8. https://www.ycombinator.com/companies/thunder-compute — профиль в каталоге Y Combinator (Startup Directory) (проверено 05.12.2026).
+8. https://www.ycombinator.com/companies/thunder-compute — профиль (сторонняя база): Y Combinator (Startup Directory) (проверено 05.12.2026).

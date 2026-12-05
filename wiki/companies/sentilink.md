@@ -4,8 +4,8 @@ name: SentiLink
 website: https://www.sentilink.com/
 sector: ["финтех: защита от мошенничества с личностью (по сайту и посту)", "ИИ и машинное обучение для детекции мошенничества (по сайту и посту)"]
 organization_type: "коммерческая компания: продукты для банков и финтеха, запрос демо на сайте (по сайту); юридическая форма не указана"
-founded: "2017 (по сайту: «SentiLink was launched in 2017»; по статье TechCrunch, 2021)"
-headquarters: "офисы в США (по сайту): Остин, Чикаго, Лос-Анджелес, Нью-Йорк, Сан-Франциско, Сиэтл (Беллвью); в Индии: Бенгалуру и Гургаон (Дели); штаб-квартира не указана"
+founded: "2017 (по сайту, 2026: «SentiLink was launched in 2017»; по статье TechCrunch, 2021: основана в середине 2017 года)"
+headquarters: "штаб-квартира не указана (по сайту, 2026); Сан-Франциско (по статье TechCrunch, 2021: «San Francisco-based», прямо о штаб-квартире не сказано); офисы в США (по сайту, 2026): Остин, Чикаго, Лос-Анджелес, Нью-Йорк, Сан-Франциско, Сиэтл (Беллвью); в Индии: Бенгалуру и Гургаон (Дели)"
 technologies: ["Python", "Go", "Rust", "Scala", "PostgreSQL", "Snowflake", "Kafka", "Redis", "Terraform", "Kubernetes", "XGBoost", "PyTorch"]
 open_source:
   license: не указано
@@ -24,7 +24,6 @@ sources:
   - {url: "https://www.sentilink.com/product/overview", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://www.sentilink.com/product/synthetic", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50370932", kind: "пост компании на HN", accessed: "2026-11-22"}
-  - {url: "https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/", kind: "независимая пресса: TechCrunch, 2021-08-05", accessed: "2026-12-05"}
   - {url: "https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/", kind: "независимая пресса: TechCrunch, 2021-08-05", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: []
@@ -57,7 +56,7 @@ last_verified: "2026-12-05"
 
 ## Что заявлено, но не проверено
 
-Утверждений без источника не осталось: цифры о клиентах, объёмах, инвесторах и наградах перенесены в разделы выше с указанием страницы сайта или поста на HN. Это данные со слов компании; реестры и пресса их не подтверждали.
+Утверждений без источника не осталось: цифры о клиентах, объёмах, инвесторах и наградах перенесены в разделы выше с указанием страницы сайта или поста на HN. Это данные со слов компании; реестры их не подтверждали, а из прессы в карточку внесены только год основания и город базирования по статье TechCrunch (2021).
 
 ## Пробелы
 
@@ -71,4 +70,4 @@ last_verified: "2026-12-05"
 4. https://www.sentilink.com/product/overview — обзор продуктов (проверено 22.11.2026).
 5. https://www.sentilink.com/product/synthetic — Synthetic Fraud Score (проверено 22.11.2026).
 6. https://news.ycombinator.com/item?id=50370932 — пост компании на HN (проверено 22.11.2026).
-7. https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/ — TechCrunch, 05.08.2021, независимая пресса (проверено 05.12.2026).
+7. https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/ — независимая пресса: TechCrunch, 05.08.2021 (проверено 05.12.2026).

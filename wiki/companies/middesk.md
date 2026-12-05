@@ -4,8 +4,8 @@ name: Middesk
 website: https://www.middesk.com/
 sector: ["финтех: верификация бизнеса и KYB для банков и финтеха (по сайту)", "данные: бизнес-идентичность из государственных источников (по сайту)"]
 organization_type: "коммерческая компания: продаёт платформу банкам, финтехам и платформам (по сайту); Series B — по посту и сайту"
-founded: "2019 (по профилю Y Combinator, Startup Directory)"
-headquarters: "не указано; офисы в Сан-Франциско и Нью-Йорке (по сайту, страница карьеры)"
+founded: "2019 (профиль Y Combinator, Startup Directory, 2026; единственный источник)"
+headquarters: "Сан-Франциско (местоположение по профилю Y Combinator, 2026, и TechCrunch, 2019); штаб-квартирой прямо не названа; офисы в Сан-Франциско и Нью-Йорке (сайт, страница карьеры, 2026)"
 technologies: ["API", "MCP", "ML-модели (по сайту)", "ИИ-агенты (по сайту)"]
 open_source:
   license: не указано
@@ -74,5 +74,5 @@ last_verified: "2026-12-05"
 6. https://www.middesk.com/resource-hub (ресурсы)
 7. https://www.middesk.com/robots.txt (правила для роботов)
 8. https://news.ycombinator.com/item?id=50342990 (пост компании на HN)
-9. https://www.ycombinator.com/companies/middesk (профиль в сторонней базе: Y Combinator, Startup Directory)
-10. https://techcrunch.com/2019/09/12/middesk/ (независимая пресса: TechCrunch, 12.09.2019)
+9. https://www.ycombinator.com/companies/middesk — профиль (сторонняя база): Y Combinator (Startup Directory) (проверено 05.12.2026).
+10. https://techcrunch.com/2019/09/12/middesk/ — независимая пресса: TechCrunch, 12.09.2019 (проверено 05.12.2026).

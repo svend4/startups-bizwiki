@@ -4,8 +4,8 @@ name: Juro
 website: https://juro.com/
 sector: ["юридические технологии: автоматизация договоров (по сайту и посту)", "ИИ-агенты: «Operator» (по сайту и посту)"]
 organization_type: "частная компания — вывод из венчурного финансирования, описанного на сайте; юрлицо «Juro Online Limited» в политике конфиденциальности"
-founded: "2016 (по сайту; по статье TechCrunch, 2018; по профилю в Википедии: 2015 — регистрация юрлица Termscloud Limited)"
-headquarters: "Великобритания, офис в Лондоне (по сайту; по статье TechCrunch, 2018; по профилю в Википедии); офис в Бостоне, США (по футеру сайта; по профилю в Википедии — американская штаб-квартира)"
+founded: "2016 (сайт компании, 2026; TechCrunch, 2018); 2015 — регистрация юрлица Termscloud Limited (Википедия, 2026)"
+headquarters: "Великобритания, Лондон (сайт компании, 2026; TechCrunch, 2018; Википедия, 2026); офис в Бостоне, США (футер сайта компании, 2026; как американская штаб-квартира — Википедия, 2026)"
 technologies: ["TypeScript/Node.js (в посте)", "MongoDB (в посте; на сайте — «MonggoDB» как инфраструктура)", "pgvector (в посте)", "AWS Bedrock (в посте; AWS как инфраструктура — по сайту)", "LiteLLM (в посте)", "Mastra (в посте)", "React (в посте)", "Algolia (по сайту)"]
 open_source:
   license: не указано
@@ -27,8 +27,6 @@ sources:
   - {url: "https://juro.com/robots.txt", kind: "правила для роботов", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50339551", kind: "пост на HN в треде «Who is hiring?»", accessed: "2026-11-10"}
   - {url: "https://techcrunch.com/2018/04/09/juro-grabs-another-2m-to-take-the-hassle-out-of-contracts/", kind: "независимая пресса: TechCrunch, 2018-04-09", accessed: "2026-12-05"}
-  - {url: "https://techcrunch.com/2018/04/09/juro-grabs-another-2m-to-take-the-hassle-out-of-contracts/", kind: "независимая пресса: TechCrunch, 2018-04-09", accessed: "2026-12-05"}
-  - {url: "https://en.wikipedia.org/wiki/Juro_(company)", kind: "профиль (сторонняя база): Wikipedia", accessed: "2026-12-05"}
   - {url: "https://en.wikipedia.org/wiki/Juro_(company)", kind: "профиль (сторонняя база): Wikipedia", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: ["зарплата £115k + equity, полная занятость, удалённо из Великобритании (в посте)", "стек: TypeScript/Node.js, MongoDB, pgvector, AWS Bedrock, LiteLLM, Mastra, React (в посте)", "инженеры выбирают ИИ-инструменты сами, компания оплачивает их использование (в посте)", "процесс найма: четыре этапа, включая разговор с CTO (в посте)", "финансирование, число договоров и стран (со слов компании; цифры расходятся)"]
@@ -83,5 +81,5 @@ last_verified: "2026-12-05"
 6. https://juro.com/trust — доверие и безопасность (проверено 10.11.2026).
 7. https://juro.com/robots.txt — правила для роботов (проверено 10.11.2026).
 8. https://news.ycombinator.com/item?id=50339551 — пост на HN (проверено 10.11.2026).
-9. https://techcrunch.com/2018/04/09/juro-grabs-another-2m-to-take-the-hassle-out-of-contracts/ — статья TechCrunch, 2018 (проверено 05.12.2026).
-10. https://en.wikipedia.org/wiki/Juro_(company) — статья Википедии о компании (проверено 05.12.2026).
+9. https://techcrunch.com/2018/04/09/juro-grabs-another-2m-to-take-the-hassle-out-of-contracts/ — независимая пресса: TechCrunch, 09.04.2018 (проверено 05.12.2026).
+10. https://en.wikipedia.org/wiki/Juro_(company) — профиль (сторонняя база): Wikipedia (проверено 05.12.2026).

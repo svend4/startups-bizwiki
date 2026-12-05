@@ -4,8 +4,8 @@ name: Paradromics
 website: https://www.paradromics.com
 sector: ["медицинские нейроинтерфейсы (BCI)"]
 organization_type: "клиническая стадия (исследования на людях, разрешённые FDA, по сайту)"
-founded: "2015 (по статье Spectrum News Austin, 2025; по профилю в Википедии)"
-headquarters: "не указано; в вакансии: Остин (Техас) или Окленд (Калифорния)"
+founded: "2015 (по статье Spectrum News Austin, 2025; по профилю в Википедии, 2026)"
+headquarters: "Остин, Техас (по статье Spectrum News Austin, 2025; по профилю в Википедии, 2026)"
 founders: ["Matt Angle (CEO, по сайту)"]
 technologies: ["Embedded Linux", "Rust", "TypeScript", "FPGA", "ASIC", "Yocto/BitBake", "машинное обучение (декодирование речи)"]
 open_source:
@@ -22,8 +22,6 @@ sources:
   - {url: "https://www.paradromics.com/", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50341026", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://spectrumlocalnews.com/austin/news/2025/09/02/paradromics-brain-bci-human-implant", kind: "независимая пресса: Spectrum News Austin, 2025-09-03", accessed: "2026-12-05"}
-  - {url: "https://spectrumlocalnews.com/austin/news/2025/09/02/paradromics-brain-bci-human-implant", kind: "независимая пресса: Spectrum News Austin, 2025-09-03", accessed: "2026-12-05"}
-  - {url: "https://en.wikipedia.org/wiki/Paradromics", kind: "профиль (сторонняя база): Wikipedia", accessed: "2026-12-05"}
   - {url: "https://en.wikipedia.org/wiki/Paradromics", kind: "профиль (сторонняя база): Wikipedia", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: ["«самый производительный BCI в мире» (со слов сайта)"]
@@ -60,9 +58,11 @@ last_verified: "2026-12-05"
 
 ## Пробелы
 
-Штаб-квартира (в шапке не уточнена: сайт её не называет, независимые источники указывают Остин), форма собственности, инвесторы, сумма финансирования, номер клинического исследования в реестре испытаний (в собранных данных не найден).
+Форма собственности, инвесторы, сумма финансирования, номер клинического исследования в реестре испытаний (в собранных данных не найден).
 
 ## Источники
 
 1. https://www.paradromics.com/ — сайт компании (проверено 10.11.2026).
 2. https://news.ycombinator.com/item?id=50341026 — пост компании (проверено 10.11.2026).
+3. https://spectrumlocalnews.com/austin/news/2025/09/02/paradromics-brain-bci-human-implant — независимая пресса: Spectrum News Austin, 03.09.2025 (проверено 05.12.2026).
+4. https://en.wikipedia.org/wiki/Paradromics — профиль (сторонняя база): Wikipedia (проверено 05.12.2026).

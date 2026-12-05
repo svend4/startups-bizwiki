@@ -4,8 +4,8 @@ name: Sumble
 website: https://sumble.com
 sector: ["B2B-данные для продаж (граф компаний)", "GTM-аналитика"]
 organization_type: "компания; юридическое название Sumble, Inc. (по микроразметке JSON-LD в HTML сайта, в видимом тексте не указано); в посте: «newco от основателей Kaggle»"
-founded: "2022 (по профилю CB Insights)"
-headquarters: "Сан-Франциско, Калифорния, США (по статье TechCrunch, 2025; по профилю CB Insights)"
+founded: "2022 (по профилю CB Insights без даты публикации, проверено в 2026)"
+headquarters: "Сан-Франциско, Калифорния, США (по статье TechCrunch, 2025; по профилю CB Insights без даты публикации, проверено в 2026)"
 technologies: ["API", "MCP", "интеграции с CRM и хранилищами данных"]
 open_source:
   license: "не указано на сайте"
@@ -22,7 +22,6 @@ sources:
   - {url: "https://apply.workable.com/sumble-inc/", kind: "страница вакансий (ссылка с сайта)", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50342433", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://techcrunch.com/2025/10/22/sumble-emerges-from-stealth-with-38-5m-to-bring-ai-powered-context-to-sales-intelligence/", kind: "независимая пресса: TechCrunch, 2025-10-22", accessed: "2026-12-05"}
-  - {url: "https://www.cbinsights.com/company/sumble", kind: "профиль (сторонняя база): CB Insights", accessed: "2026-12-05"}
   - {url: "https://www.cbinsights.com/company/sumble", kind: "профиль (сторонняя база): CB Insights", accessed: "2026-12-05"}
 verification: сайт
 unverified_claims: ["основатели — создатели Kaggle", "команда из 35 человек", "$38,5 млн от Coatue, Canaan и Square Peg Capital (в посте есть ссылка на TechCrunch)", "«Сильный product-market fit» (пост)", "«ранняя выручка» (пост)"]
@@ -72,5 +71,5 @@ API и MCP — по сайту. Ссылка на GitHub на сайте ест�
 1. https://sumble.com — сайт компании (проверено 10.11.2026).
 2. https://apply.workable.com/sumble-inc/ — страница вакансий, ссылка с сайта (содержимое не проверялось).
 3. https://news.ycombinator.com/item?id=50342433 — пост компании (проверено 10.11.2026).
-4. https://techcrunch.com/2025/10/22/sumble-emerges-from-stealth-with-38-5m-to-bring-ai-powered-context-to-sales-intelligence/ — статья TechCrunch, 22.10.2025: штаб-квартира (проверено 05.12.2026).
-5. https://www.cbinsights.com/company/sumble — профиль CB Insights: год основания и штаб-квартира (проверено 05.12.2026).
+4. https://techcrunch.com/2025/10/22/sumble-emerges-from-stealth-with-38-5m-to-bring-ai-powered-context-to-sales-intelligence/ — независимая пресса: TechCrunch, 22.10.2025 (проверено 05.12.2026).
+5. https://www.cbinsights.com/company/sumble — профиль (сторонняя база): CB Insights (проверено 05.12.2026).

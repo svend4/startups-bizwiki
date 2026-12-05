@@ -5,7 +5,7 @@ website: https://www.nrvna.ai
 sector: ["робототехника: гуманоидные роботы (по сайту)", "системы обучения роботов (по сайту)"]
 organization_type: "не указано (в собранных источниках не найдено)"
 founded: "не указано (на сайте и в посте год не назван)"
-headquarters: "Нью-Йорк, США (по профилю VCBacked, 2025; на сайте — New York City; в посте — New York, NY)"
+headquarters: "Нью-Йорк, США (по профилю VCBacked, 2025; на сайте — New York City, 2026; в посте — New York, NY, 2026)"
 technologies: ["C++", "Python", "ROS 2", "MoveIt", "cuRobo", "Altium", "SolidWorks", "EtherCAT", "CAN"]
 open_source:
   license: не указано
@@ -76,4 +76,4 @@ last_verified: "2026-12-05"
 2. https://www.nrvna.ai/careers — сайт компании, карьера (проверено 10.11.2026).
 3. https://www.nrvna.ai/research — сайт компании, исследования (проверено 10.11.2026).
 4. https://news.ycombinator.com/item?id=50383984 — пост на HN от рекрутера (проверено 10.11.2026).
-5. https://www.vcbacked.co/company/nirvana-robotics — профиль в сторонней базе VCBacked, 2025 (проверено 05.12.2026).
+5. https://www.vcbacked.co/company/nirvana-robotics — профиль (сторонняя база): VCBacked, 31.12.2025 (проверено 05.12.2026).

@@ -5,7 +5,7 @@ website: https://www.telli.com/
 sector: ["ИИ-агенты для клиентских операций (по посту и сайту)", "ИИ-агенты для B2C-компаний (по сайту)"]
 organization_type: "компания: юрлицо telli technologies GmbH (в подвале сайта); венчурный раунд (пресс-статья на сайте, со слов компании); реестр не проверялся"
 founded: "2024 (по статье Tech.eu, 2026)"
-headquarters: "Берлин-Митте, Берлин (страница карьеры: «Our HQ is in Berlin-Mitte»; по статье Tech.eu, 2026)"
+headquarters: "Берлин-Митте, Берлин (страница карьеры сайта, 2026: «Our HQ is in Berlin-Mitte»; статья Tech.eu, 2026: «Berlin-based»)"
 technologies: ["API и webhooks", "MCP", "SIP-транки", "Salesforce", "HubSpot"]
 open_source:
   license: не указано
@@ -25,7 +25,6 @@ sources:
   - {url: "https://www.telli.com/articles/telli-raises-seed-round-to-build-ai-customer-operations", kind: "пресс-статья на сайте компании", accessed: "2026-11-10"}
   - {url: "https://www.telli.com/imprint", kind: "сайт компании, импрессум", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50349443", kind: "пост в треде HN", accessed: "2026-11-10"}
-  - {url: "https://tech.eu/2026/07/23/telli-secures-15m-seed-to-automate-customer-facing-operations/", kind: "независимая пресса: Tech.eu, 2026-07-23", accessed: "2026-12-05"}
   - {url: "https://tech.eu/2026/07/23/telli-secures-15m-seed-to-automate-customer-facing-operations/", kind: "независимая пресса: Tech.eu, 2026-07-23", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: ["«The #1 AI voice platform» на главной (сайт; самооценка)", "обслуживают «миллионы» разговоров (сайт и статья; внешних данных нет)", "Charlie: «лучший» конструктор ИИ-агентов на рынке (статья; по словам компании)", "рост сервисных записей у Enpal на 30% (сайт; со слов компании)", "суммы раундов $15M и $18.5M (сайт; независимо не проверены)", "«YF F24» (в посте; на сайте такой пометки нет)", "роль «Design» (в посте; на сайте вакансии с таким названием нет)"]
@@ -77,4 +76,4 @@ robots.txt сайта частично запрещает доступ для в
 5. https://www.telli.com/articles/telli-raises-seed-round-to-build-ai-customer-operations — пресс-статья на сайте (проверено 10.11.2026).
 6. https://www.telli.com/imprint — сайт, импрессум (проверено 10.11.2026).
 7. https://news.ycombinator.com/item?id=50349443 — пост в треде «Ask HN: Who is hiring? (November 2026)» (проверено 10.11.2026).
-8. https://tech.eu/2026/07/23/telli-secures-15m-seed-to-automate-customer-facing-operations/ — статья Tech.eu, 23.07.2026 (проверено 05.12.2026).
+8. https://tech.eu/2026/07/23/telli-secures-15m-seed-to-automate-customer-facing-operations/ — независимая пресса: Tech.eu, 23.07.2026 (проверено 05.12.2026).

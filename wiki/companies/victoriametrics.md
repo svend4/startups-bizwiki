@@ -76,4 +76,4 @@ last_verified: "2026-12-05"
 1. https://victoriametrics.com/ — сайт компании (проверено 10.11.2026).
 2. https://careers.victoriametrics.com/ — страница карьеры (ссылка из поста и с сайта; содержимое не проверялось).
 3. https://news.ycombinator.com/item?id=50380208 — пост компании (проверено 10.11.2026).
-4. https://thestack.technology/one-to-watch-victoriametrics-the-story-of-a-startup-from-ukraine/ — независимая пресса: The Stack, статья от 20.03.2023 (проверено 05.12.2026).
+4. https://thestack.technology/one-to-watch-victoriametrics-the-story-of-a-startup-from-ukraine/ — независимая пресса: The Stack, 20.03.2023 (проверено 05.12.2026).

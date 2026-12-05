@@ -4,8 +4,8 @@ name: NetBird
 website: https://netbird.io/
 sector: ["сетевая безопасность: доступ по модели Zero Trust вместо VPN (по сайту)", "доступ для ИИ-агентов (в посте)"]
 organization_type: "коммерческая компания: платные тарифы и раунд Series A (по сайту); юридическая форма не указана"
-founded: "2022 (по сайту, страница прессы; со слов компании)"
-headquarters: "Берлин, Германия (по сайту, страница прессы; по статьям Tech.eu, 2024 и 2026)"
+founded: "2022 (сайт, страница прессы, 2026; со слов компании)"
+headquarters: "Берлин, Германия (сайт, страница прессы, 2026; Tech.eu, 2024 и 2026)"
 technologies: ["WireGuard", "Go"]
 open_source:
   license: "BSD-3 (по сайту, главная страница); на странице прессы «BSD-3 / AGPLv3» (расхождение)"
@@ -89,5 +89,5 @@ last_verified: "2026-12-05"
 4. https://netbird.io/press — пресс-кит.
 5. https://news.ycombinator.com/item?id=50392398 — пост на HN.
 6. https://netbird.io/robots.txt — служебный файл сайта.
-7. https://tech.eu/2024/12/03/netbird-raises-4m-for-open-source-cybersecurity-platform/ — Tech.eu, 2024.
-8. https://tech.eu/2026/01/13/netbird-announces-10m-series-a-to-expand-open-source-vpn-alternative/ — Tech.eu, 2026.
+7. https://tech.eu/2024/12/03/netbird-raises-4m-for-open-source-cybersecurity-platform/ — независимая пресса: Tech.eu, 03.12.2024 (проверено 05.12.2026).
+8. https://tech.eu/2026/01/13/netbird-announces-10m-series-a-to-expand-open-source-vpn-alternative/ — независимая пресса: Tech.eu, 13.01.2026 (проверено 05.12.2026).

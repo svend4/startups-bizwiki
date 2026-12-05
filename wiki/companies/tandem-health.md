@@ -4,7 +4,7 @@ name: Tandem Health
 website: https://tandemhealth.ai/
 sector: ["здравоохранение: ИИ-ассистент для клиницистов (по сайту и посту)", "медтех: ИИ-документация и поддержка клинических решений (по сайту)"]
 organization_type: "коммерческая компания: платные тарифы и привлечённое финансирование (по сайту); полная юридическая форма в собранных данных не указана (в футере — «Tandem Health AB»)"
-founded: "2023, август (по сайту: «Founded: August 2023» на странице карьеры; по статье The Next Web, 2026)"
+founded: "2023, август (по сайту компании, 2026: «Founded: August 2023» на странице карьеры; год 2023 — также по статье The Next Web, 2026)"
 headquarters: "Стокгольм, Швеция (по статье The Next Web, 2026)"
 technologies: ["AI Scribe (по сайту)", "Coding Assistant (по сайту)", "Clinical Decision Support (по сайту)", "ICD-10 и SNOMED (по сайту)", "стек разработки не указан (в посте и на сайте)"]
 open_source:
@@ -24,7 +24,6 @@ sources:
   - {url: "https://tandemhealth.ai/product/overview", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://tandemhealth.ai/product/pricing", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50339383", kind: "пост компании на HN", accessed: "2026-11-22"}
-  - {url: "https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund", kind: "независимая пресса: The Next Web, 2026-09-15", accessed: "2026-12-05"}
   - {url: "https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund", kind: "независимая пресса: The Next Web, 2026-09-15", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: ["раунд «$100M Series B» (в посте); на сайте «Raised: $160M», раунд не назван", "охват «14 European markets» и «most of the NHS» (в посте); на сайте «more than 10 European markets»", "экономия «5-10 minutes per patient» (в посте)"]

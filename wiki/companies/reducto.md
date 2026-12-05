@@ -4,8 +4,8 @@ name: Reducto
 website: https://reducto.ai
 sector: ["обработка документов для ИИ-систем"]
 organization_type: "частная компания (на сайте: $108 млн всего, раунд B — $75 млн, лид — a16z)"
-founded: "2023 (по статье Fortune, 2025; по профилю в каталоге Y Combinator)"
-headquarters: "Сан-Франциско, США (по профилю в каталоге Y Combinator)"
+founded: "2023 (Fortune, 2025; профиль Y Combinator, 2026)"
+headquarters: "Сан-Франциско, США (профиль Y Combinator, 2026)"
 technologies: ["REST API (OpenAPI 3.1)", "SDK для Python, Node.js (TypeScript) и Go", "MCP", "собственные модели и модели сторонних провайдеров"]
 open_source:
   license: "не указано в собранных источниках"
@@ -21,7 +21,6 @@ sources:
   - {url: "https://reducto.ai", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50341662", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://fortune.com/2025/04/25/exclusive-reducto-ai-document-parsing-startup-raises-24-5-million-series-a-led-by-benchmark/", kind: "независимая пресса: Fortune (Term Sheet), 2025-04-25", accessed: "2026-12-05"}
-  - {url: "https://www.ycombinator.com/companies/reducto", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
   - {url: "https://www.ycombinator.com/companies/reducto", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: сайт
 unverified_claims: ["рост выручки в 8 раз год к году (в посте)"]
@@ -72,6 +71,6 @@ last_verified: "2026-12-05"
 ## Источники
 
 1. https://reducto.ai — сайт компании (проверено 10.11.2026).
-2. https://news.ycombinator.com/item?id=50341662 — пост компании (проверено 10.11.2026).
-3. https://fortune.com/2025/04/25/exclusive-reducto-ai-document-parsing-startup-raises-24-5-million-series-a-led-by-benchmark/ — статья Fortune от 25.04.2025 (проверено 05.12.2026).
-4. https://www.ycombinator.com/companies/reducto — профиль компании в каталоге Y Combinator (проверено 05.12.2026).
+2. https://news.ycombinator.com/item?id=50341662 — пост компании на HN (проверено 10.11.2026).
+3. https://fortune.com/2025/04/25/exclusive-reducto-ai-document-parsing-startup-raises-24-5-million-series-a-led-by-benchmark/ — независимая пресса: Fortune (Term Sheet), 25.04.2025 (проверено 05.12.2026).
+4. https://www.ycombinator.com/companies/reducto — профиль (сторонняя база): Y Combinator (Startup Directory) (проверено 05.12.2026).

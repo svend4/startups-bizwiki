@@ -4,8 +4,8 @@ name: Curai Health
 website: https://curaihealth.com
 sector: ["здравоохранение: виртуальная медицинская помощь", "ИИ-агенты для медицины (по посту)"]
 organization_type: "не указано в собранных источниках"
-founded: "2017 (по профилю Dealroom)"
-headquarters: "Пало-Альто, США (по профилю Dealroom)"
+founded: "2017 (профиль Dealroom, проверен в 2026)"
+headquarters: "Пало-Альто, США (профиль Dealroom, проверен в 2026)"
 technologies: ["Python", "React", "React Native / Expo", "AWS", "PostgreSQL", "DynamoDB", "Docker", "Terraform", "Agents SDK", "Braintrust"]
 open_source:
   license: не указано
@@ -20,7 +20,6 @@ hiring:
 sources:
   - {url: "https://curaihealth.com/", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50342579", kind: "пост компании на HN", accessed: "2026-11-10"}
-  - {url: "https://dealroom.co/companies/curai/", kind: "профиль (сторонняя база): Dealroom", accessed: "2026-12-05"}
   - {url: "https://dealroom.co/companies/curai/", kind: "профиль (сторонняя база): Dealroom", accessed: "2026-12-05"}
 verification: сайт + пост
 unverified_claims: ["собственная клиника первичной и неотложной помощи (в посте; на сайте в собранных данных не упомянута)", "ИИ-агенты: в посте компания пишет, что строит их, чтобы расширить доступ к недорогой и качественной медицинской помощи; статус основного продукта не подтверждён (на сайте в собранных данных ИИ-агенты как основной продукт не упомянуты)", "на странице есть изображение с подписью «SOC2 and HIPAA certified» (только alt-текст; сертификаты не подтверждены)"]
@@ -69,5 +68,6 @@ Python, React, React Native / Expo, AWS, PostgreSQL, DynamoDB, Docker, Terraform
 
 ## Источники
 
-1. https://curaihealth.com/ — сайт компании (проверено 10.11.2026).
-2. https://news.ycombinator.com/item?id=50342579 — пост компании (проверено 10.11.2026).
+1. https://curaihealth.com/ — сайт компании: Curai Health (проверено 10.11.2026).
+2. https://news.ycombinator.com/item?id=50342579 — пост компании на HN: Hacker News, ноябрь 2026 (проверено 10.11.2026).
+3. https://dealroom.co/companies/curai/ — профиль (сторонняя база): Dealroom (проверено 05.12.2026).

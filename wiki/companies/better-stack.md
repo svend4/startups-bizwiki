@@ -4,8 +4,8 @@ name: Better Stack
 website: https://betterstack.com
 sector: ["наблюдаемость (observability): мониторинг, логи, трейсинг (по сайту)", "управление инцидентами и статус-страницы (по сайту)", "ИИ для расследования инцидентов: «AI SRE» (по сайту)"]
 organization_type: "коммерческий продукт по подписке (страница «Pricing»); юрлицо «Better Stack, Inc.» (подвал сайта)"
-founded: "2021 (страница карьеры, блок «Founded»; со слов компании; по статье Tech.eu, 2022)"
-headquarters: "офис в Праге (страница карьеры: «Cozy office», роли с пометкой «Prague»); удалённая работа допускается; штаб-квартира не указана"
+founded: "2021 (страница карьеры, блок «Founded», 2026, со слов компании; статья Tech.eu, 2022)"
+headquarters: "офис в Праге (страница карьеры, 2026: «Cozy office», роли с пометкой «Prague»); удалённая работа допускается; штаб-квартира не указана"
 technologies: ["Ruby on Rails", "PostgreSQL", "Redis", "ClickHouse", "Redpanda", "JavaScript", "Vue.js", "Vanilla.js", "Turbo", "Tailwind", "Docker", "Vector"]
 open_source:
   license: не указано
@@ -78,4 +78,4 @@ last_verified: "2026-12-05"
 5. https://betterstack.com/pricing — тарифы (проверено 22.11.2026).
 6. https://betterstack.com/security — безопасность (проверено 22.11.2026).
 7. https://news.ycombinator.com/item?id=50339853 — пост компании на HN (проверено 22.11.2026).
-8. https://tech.eu/2022/07/21/better-stack-nets-186-million-to-help-developers-in-building-better-internet — статья Tech.eu, 21.07.2022 (проверено 05.12.2026).
+8. https://tech.eu/2022/07/21/better-stack-nets-186-million-to-help-developers-in-building-better-internet — независимая пресса: Tech.eu, 21.07.2022 (проверено 05.12.2026).

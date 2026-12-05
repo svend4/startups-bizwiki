@@ -5,7 +5,7 @@ website: https://www.uncountable.com
 sector: ["R&D для промышленных учёных в материалах, химии и науках о жизни (по посту)", "ИИ-платформа для разработки продуктов: ELN, LIMS, QMS, PLM (по сайту)"]
 organization_type: "SaaS-поставщик для корпоративных R&D-команд (по посту и сайту); юридическая форма не указана"
 founded: "2016 (по статье MIT News, 2021)"
-headquarters: "Сан-Франциско, Калифорния, США (по сайту, в подвале страниц)"
+headquarters: "Сан-Франциско, Калифорния, США (сайт компании, подвал страниц, 2026)"
 technologies: ["AWS", "AWS Bedrock", "AWS CloudFront", "REST API", "webhooks", "SAML v2", "SCIM", "Microsoft Purview", "Splunk", "Datadog"]
 open_source:
   license: не указано
@@ -73,7 +73,7 @@ last_verified: "2026-12-05"
 
 ## Источники
 
-Проверено 22.11.2026.
+Проверено 05.12.2026.
 1. https://www.uncountable.com/ — главная.
 2. https://www.uncountable.com/company — «Company».
 3. https://www.uncountable.com/cloud-platform — платформа.
@@ -81,4 +81,4 @@ last_verified: "2026-12-05"
 5. https://www.uncountable.com/hiring/hn — вакансии.
 6. https://www.uncountable.com/robots.txt — robots.txt.
 7. https://news.ycombinator.com/item?id=50341284 — пост на HN.
-8. https://news.mit.edu/2021/uncountable-rd-0713 — статья MIT News (2021).
+8. https://news.mit.edu/2021/uncountable-rd-0713 — независимая пресса: MIT News, 13.07.2021 (проверено 05.12.2026).

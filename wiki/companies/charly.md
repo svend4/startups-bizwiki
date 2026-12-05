@@ -4,8 +4,8 @@ name: "Charly (Zaitgeist Innovation Group GmbH)"
 website: https://hallocharly.de/
 sector: ["госуправление (GovTech): ИИ-ассистент для муниципалитетов и районов (по сайту)", "голосовой ИИ-ассистент (по посту)"]
 organization_type: "коммерческая компания: GmbH по импрессуму; «GovTech-стартап» — самоописание на сайте (страница вакансии)"
-founded: "2025 (по сайту: «Gegründet 2025» на главной странице)"
-headquarters: "Берлин, Германия (по импрессуму; офис у Rosenthaler Platz — по карьерной странице; по статье Ostdeutsche Allgemeine, 2026)"
+founded: "2025 (по сайту, 2026: «Gegründet 2025» на главной странице)"
+headquarters: "Берлин, Германия (по импрессуму, 2026; офис у Rosenthaler Platz — по карьерной странице, 2026; по статье Ostdeutsche Allgemeine, 2026)"
 technologies: ["React", "TypeScript", "PyTorch"]
 open_source:
   license: не указано
@@ -79,4 +79,4 @@ last_verified: "2026-12-05"
 6. https://hallocharly.de/en/careers/account-executive-govtech — проверено 22.11.2026.
 7. https://hallocharly.de/robots.txt — проверено 22.11.2026.
 8. https://news.ycombinator.com/item?id=50340113 — пост на HN, проверено 22.11.2026.
-9. https://ostdeutscheallgemeine.com/article/ki-assistent-panketal-schaltet-am-dienstag-charly-am-telefon-frei-10652329 — независимая пресса (Ostdeutsche Allgemeine, 30.11.2026), проверено 05.12.2026.
+9. https://ostdeutscheallgemeine.com/article/ki-assistent-panketal-schaltet-am-dienstag-charly-am-telefon-frei-10652329 — независимая пресса: Ostdeutsche Allgemeine, 30.11.2026 (проверено 05.12.2026).

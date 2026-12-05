@@ -4,8 +4,8 @@ name: Special
 website: https://www.special.co/
 sector: ["холдинг: ИИ-операционная система для критически важных отраслей США (по сайту)", "здравоохранение: уход за пожилыми, первая сфера (по сайту)"]
 organization_type: "холдинговая компания (по сайту: «holding company»); вид собственности и юридическое лицо не указаны"
-founded: "2025 (по профилю Preqin)"
-headquarters: "Майами, Флорида, США (по профилю Preqin, поле «Location»)"
+founded: "2025 (профиль в базе Preqin, просмотрен в 2026 году; дата публикации не указана)"
+headquarters: "Майами, Флорида, США (профиль в базе Preqin, поле «Location», просмотрен в 2026 году)"
 technologies: ["ИИ-операционная система «SpecialOS» (по сайту)", "передовые модели ведущих ИИ-лабораторий с маршрутизацией задач (по сайту)", "дообучение моделей на данных компаний (по сайту)"]
 open_source:
   license: не указано
@@ -22,8 +22,7 @@ sources:
   - {url: "https://www.special.co/vision", kind: "сайт компании (статья о запуске)", accessed: "2026-11-10"}
   - {url: "https://www.special.co/careers", kind: "сайт компании (страница вакансий)", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50353641", kind: "пост компании на HN", accessed: "2026-11-10"}
-  - {url: "https://www.preqin.com/data/profile/asset/special-holdings-inc-/803193", kind: "профиль (сторонняя база): Preqin (год основания)", accessed: "2026-12-05"}
-  - {url: "https://www.preqin.com/data/profile/asset/special-holdings-inc-/803193", kind: "профиль (сторонняя база): Preqin (местоположение)", accessed: "2026-12-05"}
+  - {url: "https://www.preqin.com/data/profile/asset/special-holdings-inc-/803193", kind: "профиль (сторонняя база): Preqin", accessed: "2026-12-05"}
 verification: сайт + пост
 unverified_claims: ["авторы статьи говорят, что работали в DOGE (по статье на сайте и в посте)", "договор на первую покупку в Техасе уже подписан; более 1,400 пациентов (со слов компании)", "раунд возглавила Andreessen Horowitz; сумма не указана", "планы: рост зарплат медсестёр и публикация billing claims Figure Health"]
 last_verified: "2026-12-05"
@@ -84,4 +83,4 @@ last_verified: "2026-12-05"
 2. https://www.special.co/vision — статья «Introducing Special» (проверено 10.11.2026).
 3. https://www.special.co/careers — страница вакансий (проверено 10.11.2026).
 4. https://news.ycombinator.com/item?id=50353641 — пост компании на HN (проверено 10.11.2026).
-5. https://www.preqin.com/data/profile/asset/special-holdings-inc-/803193 — профиль компании в базе Preqin (проверено 05.12.2026).
+5. https://www.preqin.com/data/profile/asset/special-holdings-inc-/803193 — профиль (сторонняя база): Preqin (проверено 05.12.2026).

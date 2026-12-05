@@ -4,8 +4,8 @@ name: Mastra
 website: https://mastra.ai
 sector: ["ИИ-агенты", "инфраструктура для разработчиков"]
 organization_type: не указано
-founded: "2024 (по профилю в Y Combinator Startup Directory)"
-headquarters: "Сан-Франциско, США (по профилю в Y Combinator Startup Directory)"
+founded: "2024 (профиль Y Combinator Startup Directory, проверен в 2026)"
+headquarters: "Сан-Франциско, США (профиль Y Combinator Startup Directory, проверен в 2026; в профиле назван только город)"
 technologies: ["TypeScript", "Node.js", "React", "Next.js", "MCP", "OpenAI", "Anthropic", "Gemini"]
 open_source:
   license: "Apache-2.0 (ядро); enterprise-функции — source-available"
@@ -73,4 +73,4 @@ last_verified: "2026-12-05"
 1. https://mastra.ai — сайт компании (проверено 10.11.2026).
 2. https://mastra.ai/templates — страница шаблонов на сайте компании (проверено 10.11.2026).
 3. https://news.ycombinator.com/item?id=50339514 — пост компании в теме «Ask HN: Who is hiring? (November 2026)» (проверено 10.11.2026).
-4. https://www.ycombinator.com/companies/mastra — профиль компании в каталоге Y Combinator Startup Directory (проверено 05.12.2026).
+4. https://www.ycombinator.com/companies/mastra — профиль (сторонняя база): Y Combinator (Startup Directory) (проверено 05.12.2026).

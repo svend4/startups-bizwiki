@@ -4,8 +4,8 @@ name: Proxima Fusion
 website: "https://www.proximafusion.com"
 sector: ["термоядерная энергетика", "стеллараторы"]
 organization_type: "частная компания (Proxima Fusion GmbH)"
-founded: не указано
-headquarters: "Мюнхен (юридический адрес; по статьям TechCrunch, 2024, и TNW, 2024); команды в Мюнхене, Цюрихе и Оксфорде (в посте)"
+founded: "не указано (сайт компании, 2026: год не назван; TechCrunch, 2024, и TNW, 2024: год основания не назван)"
+headquarters: "Мюнхен, Германия (выходные данные сайта, 2026: юридический адрес; TechCrunch, 2024; TNW, 2024); команды в Мюнхене, Цюрихе и Оксфорде (пост компании на HN, 2026)"
 registration: "HRB 283423, суд Мюнхена (по выходным данным сайта)"
 managing_directors: ["Francesco Sciortino", "Lucio Milanese"]
 technologies: ["Python", "Linux", "Kubernetes", "Ray", "Dask", "HPC"]

@@ -28,7 +28,6 @@ sources:
   - {url: "https://www.sunsave.energy/robots.txt", kind: "сайт компании, robots.txt", accessed: "2026-11-10"}
   - {url: "https://tech.eu/2025/07/21/sunsave-raises-ps113m-to-scale-uks-first-solar-subscription-service/", kind: "независимая пресса: Tech.eu, 2025-07-21", accessed: "2026-12-05"}
   - {url: "https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721", kind: "независимая пресса: UKTN (UK Tech News), 2025-07-21", accessed: "2026-12-05"}
-  - {url: "https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721", kind: "независимая пресса: UKTN (UK Tech News), 2025-07-21", accessed: "2026-12-05"}
 verification: сайт + пост + независимый источник
 unverified_claims: []
 last_verified: "2026-12-05"
@@ -80,7 +79,5 @@ last_verified: "2026-12-05"
 6. https://www.sunsave.energy/sunsave-sona — Sunsave Sona.
 7. https://news.ycombinator.com/item?id=50427924 — пост компании на HN.
 8. https://www.sunsave.energy/robots.txt — robots.txt сайта.
-9. https://tech.eu/2025/07/21/sunsave-raises-ps113m-to-scale-uks-first-solar-subscription-service/ — независимая пресса: Tech.eu, 21.07.2025.
-10. https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721 — независимая пресса: UKTN (UK Tech News), 21.07.2025.
-
-Страницы 1–8 открыты 10.11.2026, страницы 9–10 — 05.12.2026.
+9. https://tech.eu/2025/07/21/sunsave-raises-ps113m-to-scale-uks-first-solar-subscription-service/ — независимая пресса: Tech.eu, 21.07.2025 (проверено 05.12.2026).
+10. https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721 — независимая пресса: UKTN (UK Tech News), 21.07.2025 (проверено 05.12.2026).
