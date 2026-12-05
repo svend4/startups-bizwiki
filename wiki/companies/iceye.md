@@ -26,6 +26,7 @@ sources:
   - {url: "https://news.ycombinator.com/item?id=50376253", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://en.wikipedia.org/wiki/ICEYE", kind: "профиль (сторонняя база): Wikipedia (English), 2026-12-02", accessed: "2026-12-05"}
   - {url: "https://www.therecursive.com/polish-finnish-iceye-reaches-decacorn-status/", kind: "независимая пресса: The Recursive, 2026-06-09", accessed: "2026-12-05"}
+  - {url: "https://www.satellitetoday.com/finance/2022/02/03/iceye-raises-136m-in-series-d-funding-round/", kind: "независимая пресса: Via Satellite, 2022-02-03", accessed: "2026-12-05"}
   - {url: "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2639822-1", kind: "реестр: PRH / YTJ (Патентно-регистрационное ведомство Финляндии), открытые данные торгового реестра", accessed: "2026-12-05"}
 verification: "сайт + пост + независимый источник"
 unverified_claims: ["на сайте, со слов компании: владение крупнейшей в мире SAR-группировкой; более 70 спутников, запущенных с 2018 года; более 1 000 сотрудников; доставка за час через облако; упоминания в FT1000 и TIME", "три команды платформы: Core Platform, Developer Enablement, SRE (в посте)", "Kubernetes в облаке, на собственных дата-центрах и на площадках заказчиков без интернета; через эту платформу идут спутниковые задачи и доставка снимков (в посте)"]
@@ -67,6 +68,7 @@ last_verified: "2026-12-05"
 - Города вакансий: на странице «О компании» (https://www.iceye.com/company?hsLang=en) названы шесть городов — Афины, Берлин, Эспоо, Токио, Валенсия, Варшава; в посте — два (Эспоо и Берлин). Записаны оба варианта.
 - Сайт пишет о сценах до 120 000 км², но самый широкий из перечисленных режимов — Scan Wide, 200 × 300 км (60 000 км²); на сайте пояснения этой разницы нет.
 - Штаб-квартира: Via Satellite (03.02.2022, https://www.satellitetoday.com/finance/2022/02/03/iceye-raises-136m-in-series-d-funding-round/) пишет, что компания базируется в Хельсинки, а сайт, Wikipedia (2026) и реестр PRH/YTJ (адрес зарегистрирован 28.05.2018) указывают Эспоо; записан Эспоо.
+- Численность: сайт (со слов компании) называет более 1 000 сотрудников; Wikipedia (English, 02.12.2026) — более 900 в тексте статьи и 1 500 в инфобоксе (2026); записаны все значения.
 - В реестре PRH/YTJ основной вид деятельности ICEYE Oy записан как инженерное проектирование для градостроительства (код 71121), а сайт регистранта — www.iceye.fi; это не совпадает с описанием на сайте компании (спутниковые SAR-данные, iceye.com).
 
 ## Источники
@@ -80,3 +82,4 @@ last_verified: "2026-12-05"
 7. https://en.wikipedia.org/wiki/ICEYE — профиль (сторонняя база): Wikipedia (English), 02.12.2026 (проверено 05.12.2026).
 8. https://www.therecursive.com/polish-finnish-iceye-reaches-decacorn-status/ — независимая пресса: The Recursive, 09.06.2026 (проверено 05.12.2026).
 9. https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2639822-1 — реестр: PRH / YTJ (Патентно-регистрационное ведомство Финляндии), открытые данные торгового реестра (проверено 05.12.2026).
+10. https://www.satellitetoday.com/finance/2022/02/03/iceye-raises-136m-in-series-d-funding-round/ — независимая пресса: Via Satellite, 03.02.2022 (проверено 05.12.2026).
