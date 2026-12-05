@@ -26,8 +26,8 @@ sources:
   - {url: "https://news.ycombinator.com/item?id=50376253", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://en.wikipedia.org/wiki/ICEYE", kind: "профиль (сторонняя база): Wikipedia (English), 2026-12-02", accessed: "2026-12-05"}
   - {url: "https://www.therecursive.com/polish-finnish-iceye-reaches-decacorn-status/", kind: "независимая пресса: The Recursive, 2026-06-09", accessed: "2026-12-05"}
-  - {url: "https://www.satellitetoday.com/finance/2022/02/03/iceye-raises-136m-in-series-d-funding-round/", kind: "независимая пресса: Via Satellite, 2022-02-03", accessed: "2026-12-05"}
   - {url: "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2639822-1", kind: "реестр: PRH / YTJ (Патентно-регистрационное ведомство Финляндии), открытые данные торгового реестра", accessed: "2026-12-05"}
+  - {url: "https://www.satellitetoday.com/finance/2022/02/03/iceye-raises-136m-in-series-d-funding-round/", kind: "независимая пресса: Via Satellite, 2022-02-03", accessed: "2026-12-05"}
 verification: "сайт + пост + независимый источник"
 unverified_claims: ["на сайте, со слов компании: владение крупнейшей в мире SAR-группировкой; более 70 спутников, запущенных с 2018 года; более 1 000 сотрудников; доставка за час через облако; упоминания в FT1000 и TIME", "три команды платформы: Core Platform, Developer Enablement, SRE (в посте)", "Kubernetes в облаке, на собственных дата-центрах и на площадках заказчиков без интернета; через эту платформу идут спутниковые задачи и доставка снимков (в посте)"]
 last_verified: "2026-12-05"
