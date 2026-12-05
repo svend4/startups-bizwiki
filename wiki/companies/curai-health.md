@@ -65,7 +65,7 @@ Python, React, React Native / Expo, AWS, PostgreSQL, DynamoDB, Docker, Terraform
 
 ## Пробелы
 
-Юридическое лицо. Инвесторы: на сайте и в посте в собранных данных не названы, а профиль Dealroom (проверено 05.12.2026) называет Khosla Ventures и General Catalyst (раунды в мае 2018 года, $11 млн, и в декабре 2020 года, $28 млн), а также Civilization Ventures, Morningside, PeopleTech Angels и PeopleTech Partners; другими источниками это не подтверждено. Требования к лицензированию медицинской деятельности на сайте не описаны.
+Юридическое лицо. Инвесторы: на сайте и в посте в собранных данных не названы, а профиль Dealroom (проверено 05.12.2026) называет Khosla Ventures и General Catalyst (раунды в мае 2018 года, $11 млн, и в декабре 2020 года, $28 млн), а также Civilization Ventures, Morningside, PeopleTech Angels и PeopleTech Partners; Khosla Ventures, General Catalyst и Morningside (Morningside Ventures) названы и в статье MedCity News (2020), остальных инвесторов другими источниками подтвердить не удалось. По статье MedCity News (2020) раунд декабря 2020 года составил $27,5 млн (серия B во главе с Morningside Ventures), а по профилю Dealroom — $28 млн. Требования к лицензированию медицинской деятельности на сайте не описаны.
 
 ## Источники
 

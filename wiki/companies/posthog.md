@@ -5,7 +5,7 @@ website: "https://posthog.com"
 sector: ["продуктовая аналитика и связанные инструменты (Product Analytics, Session Replay, Error Tracking, Feature Flags, Experiments)"]
 organization_type: не указано
 founded: "2020 (сайт компании, страница About, 2026: набор Y Combinator W20 и запуск MVP на Hacker News в 2020 году; профиль Y Combinator Startup Directory, проверен в 2026: «Founded: 2020», дата публикации профиля не указана)"
-headquarters: "Сан-Франциско (профиль Y Combinator Startup Directory, поле «Location», проверен в 2026; дата публикации профиля не указана; штаб-квартирой прямо не названа; пост компании на HN, 2026: полностью удалённая команда; по статье Built In, 2020)"
+headquarters: "Сан-Франциско (профиль Y Combinator Startup Directory, поле «Location», проверен в 2026; дата публикации профиля не указана; статья Built In, 17.12.2020: «San Francisco-based»; штаб-квартирой прямо не названа; пост компании на HN, 2026: полностью удалённая команда)"
 technologies: []
 open_source:
   license: не указано
@@ -57,7 +57,7 @@ last_verified: "2026-12-05"
 
 ## Пробелы
 
-Стек, лицензия и репозиторий, инвесторы. Сан-Франциско как местоположение компании указан в поле «Location» профиля Y Combinator Startup Directory (дата публикации не указана) и в статье Built In 2020 года («San Francisco-based»); штаб-квартирой город ни в одном из этих источников прямо не назван, и актуальность статьи 2020 года на 2026 год не установлена. Местоположение расходится между источниками: профиль Y Combinator Startup Directory («Location: San Francisco») и статья Built In 2020 года («San Francisco-based») указывают Сан-Франциско, а пост компании на HN описывает полностью удалённую команду. Размер команды тоже расходится: в профиле Y Combinator Startup Directory — «Team Size: 150», на странице карьеры — более 230 человек. В профиле Y Combinator Startup Directory вакансия AI Research Engineer помечена «Hybrid (UK)», а в посте компании на HN работа описана как полностью удалённая.
+Стек, лицензия и репозиторий; инвесторы на 2026 год не установлены (статья Built In 2020 года называет раунды 2020 года, но в карточку они не внесены). Сан-Франциско указан в поле «Location» профиля Y Combinator Startup Directory (дата публикации не указана) и в статье Built In 2020 года («San Francisco-based»), но штаб-квартирой ни в одном из них прямо не назван, актуальность статьи на 2026 год не установлена, а пост компании на HN описывает полностью удалённую команду. Размер команды тоже расходится: в профиле Y Combinator Startup Directory — «Team Size: 150», на странице карьеры — более 230 человек. В профиле Y Combinator Startup Directory вакансия AI Research Engineer помечена «Hybrid (UK)», а в посте компании на HN работа описана как полностью удалённая.
 
 ## Источники
 
