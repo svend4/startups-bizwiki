@@ -18,7 +18,7 @@ _spec = importlib.util.spec_from_file_location("wiki_base", ROOT / "tools" / "wi
 wb = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(wb)
 
-TODAY = dt.date(2026, 11, 22)
+TODAY = dt.date.today()  # как у команды validate: даты проверки не могут быть позже текущего дня
 
 VALID = """---
 id: demo
