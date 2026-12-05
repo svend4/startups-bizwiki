@@ -4,8 +4,8 @@ name: Reducto
 website: https://reducto.ai
 sector: ["обработка документов для ИИ-систем"]
 organization_type: "частная компания (на сайте: $108 млн всего, раунд B — $75 млн, лид — a16z)"
-founded: "2023 (Fortune, 2025; профиль Y Combinator, 2026)"
-headquarters: "Сан-Франциско, США (профиль Y Combinator, 2026)"
+founded: "2023 (Fortune, 2025; профиль Y Combinator)"
+headquarters: "Сан-Франциско, США (профиль Y Combinator)"
 technologies: ["REST API (OpenAPI 3.1)", "SDK для Python, Node.js (TypeScript) и Go", "MCP", "собственные модели и модели сторонних провайдеров"]
 open_source:
   license: "не указано в собранных источниках"
@@ -66,7 +66,7 @@ last_verified: "2026-12-05"
 
 ## Пробелы
 
-Основатели, стек бэкенда, лицензия SDK.
+Основатели (на сайте не указаны), стек бэкенда, лицензия SDK.
 
 ## Источники
 

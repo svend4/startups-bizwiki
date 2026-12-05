@@ -68,6 +68,12 @@ last_verified: "2026-12-05"
 
 Численность команды, финансирование, структура владения, стек, открытый код.
 
+В посте на HN (2026) компания названа «молодой», а Startupticker.ch (21.01.2019) пишет, что она основана в 2017 году («Established in 2017»).
+
+В карточке как аудируемая сеть по сайту указан только Solana, а Startupticker.ch (2019) пишет, что ChainSecurity нашла уязвимость в обновлении Ethereum («identified a security loophole in Ethereum’s smart contracts»).
+
+По сайту юридическое название — Decentralized Security AG, а на странице Startupticker.ch компания указана как «ChainSecurity AG».
+
 ## Источники
 
 1. https://chainsecurity.com/ — сайт компании (проверено 10.11.2026).

@@ -67,6 +67,8 @@ TechCrunch в статье 2024 года называет Proxima Fusion мюн�
 
 Год основания, инвесторы (на сайте не указаны), численность команды, число открытых позиций.
 
+Статус первого спин-оффа Института физики плазмы Макса Планка в карточке значится как заявленный только в посте, тогда как TechCrunch (2024-04-09: «the first spin-out from the lauded Max Planck Institute for Plasma Physics (IPP)») и TNW (2024-04-10: «the first company to spin out from the esteemed Max Planck Institute for Plasma Physics») пишут об этом прямо.
+
 ## Источники
 
 1. https://www.proximafusion.com/ — сайт компании (проверено 10.11.2026).
