@@ -5,7 +5,7 @@ website: https://www.mechanize.work/
 sector: ["ИИ-агенты: среды и оценки для кодирующих агентов (по сайту)", "обучающие среды и задачи для ИИ-моделей (по сайту)"]
 organization_type: "компания (по сайту: «Mechanize, Inc.»); регистрационные данные не указаны"
 founded: "не указано (на сайте не названа дата основания; пресс-релиз «Announcing Mechanize, Inc.» датирован 17.04.2025)"
-headquarters: "не указано (на сайте не названа штаб-квартира; вакансии очные, Сан-Франциско)"
+headquarters: "Сан-Франциско, США (по статье The Decoder, 2025)"
 technologies: ["Python", "контейнеры", "LLM-грейдеры"]
 open_source:
   license: не указано
@@ -25,9 +25,10 @@ sources:
   - {url: "https://www.mechanize.work/apply/research-engineer-alignment/", kind: "сайт компании (вакансия)", accessed: "2026-11-22"}
   - {url: "https://www.mechanize.work/press-releases/", kind: "сайт компании (пресс-релизы)", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50346820", kind: "пост компании на HN", accessed: "2026-11-22"}
-verification: сайт + пост
+  - {url: "https://the-decoder.com/mechanize-is-building-digital-offices-to-train-ai-agents-to-fully-automate-computer-work/", kind: "независимая пресса: The Decoder, 2025-06-15", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["спрос выше, чем компания успевает выполнять, поэтому она нанимает быстро (в посте)", "раунд 9,1 млн долларов по заголовку пресс-релиза от 24.04.2026 (со слов компании)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Mechanize
@@ -38,7 +39,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-По сайту, компания называется «Mechanize, Inc.». По разметке главной страницы сооснователи — Matthew Barnett, Tamay Besiroglu и Ege Erdil. Пресс-релиз «Announcing Mechanize, Inc.» датирован 17.04.2025. По странице сайта «о работе» (со слов компании), в команде около 35 человек.
+По сайту, компания называется «Mechanize, Inc.». По разметке главной страницы сооснователи — Matthew Barnett, Tamay Besiroglu и Ege Erdil. Пресс-релиз «Announcing Mechanize, Inc.» датирован 17.04.2025. По странице сайта «о работе» (со слов компании), в команде около 35 человек. По статье The Decoder (2025), Mechanize — стартап, базирующийся в Сан-Франциско.
 
 ## Чем занимаются
 
@@ -61,7 +62,7 @@ last_verified: "2026-11-22"
 
 ## Пробелы
 
-Не указаны дата основания, штаб-квартира, регистрационные данные, клиенты и лицензия. Не открывались страница собеседований (лимит страниц), эссе, подкаст и профили сооснователей из разметки главной страницы (ссылки X и LinkedIn). Независимые источники (реестр, пресса, репозитории) не проверялись. Идентичность подтверждена: пост ведёт на mechanize.work/apply/, роли и зарплаты совпадают с сайтом.
+Не указаны дата основания, регистрационные данные, клиенты и лицензия. Не открывались страница собеседований (лимит страниц), эссе, подкаст и профили сооснователей из разметки главной страницы (ссылки X и LinkedIn). Реестр и репозитории не проверялись. Идентичность подтверждена: пост ведёт на mechanize.work/apply/, роли и зарплаты совпадают с сайтом.
 
 ## Источники
 
@@ -72,3 +73,4 @@ last_verified: "2026-11-22"
 5. https://www.mechanize.work/apply/research-engineer-alignment/ — вакансия (проверено 22.11.2026).
 6. https://www.mechanize.work/press-releases/ — пресс-релизы (проверено 22.11.2026).
 7. https://news.ycombinator.com/item?id=50346820 — пост на HN (проверено 22.11.2026).
+8. https://the-decoder.com/mechanize-is-building-digital-offices-to-train-ai-agents-to-fully-automate-computer-work/ — независимая пресса: The Decoder, 15.06.2025 (проверено 05.12.2026).
