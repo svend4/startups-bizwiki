@@ -5,7 +5,7 @@ website: https://www.opsfleet.com/
 sector: ["ИИ, данные и DevOps: агентство услуг для технологических и корпоративных компаний (по сайту)", "облачные и ИИ-сервисы (по посту)"]
 organization_type: "сервисное агентство (по сайту: «AI, Data, and DevOps agency»); юридическая форма не указана"
 founded: "не указано на проверенных страницах сайта (в посте: 2015, не подтверждено)"
-headquarters: "адрес не указан на проверенных страницах сайта (по сайту: remote-first; в посте: REMOTE (EEA))"
+headquarters: "Тель-Авив, Израиль (по статье Ynetnews, 2026); точный адрес на проверенных страницах сайта не указан (по сайту: remote-first; в посте: REMOTE (EEA))"
 technologies: ["Python", "AWS Bedrock", "GCP Vertex AI", "Strands Agents", "LangChain", "Agno", "Deep Agents", "Google ADK", "Airflow", "Vector DBs", "Kubernetes", "Terraform", "Grafana", "Argo", "Elasticsearch", "MongoDB", "Datadog", "GitHub Actions"]
 open_source:
   license: не указано
@@ -25,9 +25,10 @@ sources:
   - {url: "https://www.opsfleet.com/data-as-a-service", kind: "сайт компании (данные)", accessed: "2026-11-10"}
   - {url: "https://www.opsfleet.com/robots.txt", kind: "правила обхода (robots.txt)", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50349129", kind: "пост на HN; заголовок «Opsfleet», автор не подтверждён", accessed: "2026-11-10"}
-verification: частично
+  - {url: "https://www.ynetnews.com/business/article/b1id5e9ewl", kind: "независимая пресса: Ynetnews (ynet Global), 2026-01-06", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["год основания 2015 (в посте; на проверенных страницах сайта не указан)", "70+ инженеров (в посте; на сайте 90+)", "партнёрство с Google Cloud и Snowflake (в посте; на сайте только логотипы)", "проекты на AWS Bedrock и GCP Vertex AI (в посте)", "статус AWS Premier Tier Services Partner с AI competency (сайт; не проверено независимо)", "кейс Cloudinary: снижение нагрузки на дежурство до 10% (сайт; со слов компании)", "отзывы клиентов, в том числе Dell и Cloudinary (сайт; со слов компании)"]
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # Opsfleet
@@ -38,7 +39,7 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-По сайту, клиенты — технологические и корпоративные компании. Отзывы восьми компаний на главной (Dell, Cloudinary, Windward и другие) — со слов компании. Руководители: CEO — Leonid Mirsky, CTO — Alex Freidman («О нас»). По главной странице сайта, компания — AWS Premier Tier Services Partner с сертификацией AI competency (со слов компании, независимо не проверено); в блоке «Our partners» по разметке страницы показаны логотипы AWS, Google, Snowflake и Coralogix.
+По сайту, клиенты — технологические и корпоративные компании. Отзывы восьми компаний на главной (Dell, Cloudinary, Windward и другие) — со слов компании. Руководители: CEO — Leonid Mirsky, CTO — Alex Freidman («О нас»). По главной странице сайта, компания — AWS Premier Tier Services Partner с сертификацией AI competency (со слов компании, независимо не проверено); в блоке «Our partners» по разметке страницы показаны логотипы AWS, Google, Snowflake и Coralogix. По статье Ynetnews (2026), компания базируется в Тель-Авиве; страна (Израиль) следует из контекста статьи, где Opsfleet названа израильской компанией.
 
 ## Чем занимаются
 
@@ -64,11 +65,11 @@ last_verified: "2026-11-10"
 
 ## Пробелы
 
-- На проверенных страницах сайта (главная, о компании, карьера, ИИ, данные) не указаны год основания, юридическая форма, адрес офиса и имена основателей; страница контактов и карта сайта не проверялись.
+- На проверенных страницах сайта (главная, о компании, карьера, ИИ, данные) не указаны год основания, юридическая форма, адрес офиса и имена основателей; страница контактов и карта сайта не проверялись. Город штаб-квартиры (Тель-Авив) установлен по статье Ynetnews (2026), точный адрес не установлен.
 - Расхождение: 70+ и 90+ инженеров. Отзывы на странице данных касаются «Raven Data», связь не объяснена.
 - robots.txt запрещает /cgi-bin/ и страницу кейса /case-study/graviton-migration-case-study/; их содержимое не учтено.
 - В посте нет ссылки на opsfleet.com; связь с компанией основана на названии «Opsfleet» в заголовке поста, а также на совпадении описания и этапов найма. Ссылка на вакансию в LinkedIn из поста указана, но её содержимое не проверено.
-- В собранных источниках нет независимых (реестр, пресса), поэтому проверка «частично».
+- Независимый источник один — статья Ynetnews (2026), она подтверждает только город штаб-квартиры; второго независимого подтверждения нет. Год основания независимо не подтверждён (в посте: 2015), реестровых данных нет.
 
 ## Источники
 
@@ -79,3 +80,4 @@ last_verified: "2026-11-10"
 5. https://www.opsfleet.com/data-as-a-service — данные.
 6. https://www.opsfleet.com/robots.txt — правила обхода.
 7. https://news.ycombinator.com/item?id=50349129 — пост на HN.
+8. https://www.ynetnews.com/business/article/b1id5e9ewl — независимая пресса: Ynetnews (ynet Global), 06.01.2026 (проверено 05.12.2026).

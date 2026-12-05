@@ -4,8 +4,8 @@ name: Mastra
 website: https://mastra.ai
 sector: ["ИИ-агенты", "инфраструктура для разработчиков"]
 organization_type: не указано
-founded: не указано
-headquarters: не указано
+founded: "2024 (по профилю в Y Combinator Startup Directory)"
+headquarters: "Сан-Франциско, США (по профилю в Y Combinator Startup Directory)"
 technologies: ["TypeScript", "Node.js", "React", "Next.js", "MCP", "OpenAI", "Anthropic", "Gemini"]
 open_source:
   license: "Apache-2.0 (ядро); enterprise-функции — source-available"
@@ -21,9 +21,10 @@ sources:
   - {url: "https://mastra.ai", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://mastra.ai/templates", kind: "сайт компании, страница шаблонов", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50339514", kind: "пост компании на HN", accessed: "2026-11-10"}
+  - {url: "https://www.ycombinator.com/companies/mastra", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: сайт
 unverified_claims: ["«пара сделок в неделю»", "большинство лидов уже используют открытый фреймворк"]
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # Mastra
@@ -34,7 +35,7 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-По собственному описанию, Mastra — открытый проект. Ядро распространяется по лицензии Apache 2.0, enterprise-функции — по лицензии «source-available» (Mastra Enterprise License). Год основания, штаб-квартира, основатели и инвесторы в видимом тексте главной страницы и страницы шаблонов не указаны. Однако в микроразметке (JSON-LD) в HTML главной страницы указаны дата основания (октябрь 2024 года), юридическое лицо Kepler Software Inc с адресом в Сан-Франциско и три основателя: Sam Bhagwat (CEO), Abhi Aiyer (CTO) и Shane Thomas (CPO). Инвесторы там не названы.
+По собственному описанию, Mastra — открытый проект. Ядро распространяется по лицензии Apache 2.0, enterprise-функции — по лицензии «source-available» (Mastra Enterprise License). Год основания, штаб-квартира, основатели и инвесторы в видимом тексте главной страницы и страницы шаблонов не указаны. Однако в микроразметке (JSON-LD) в HTML главной страницы указаны дата основания (октябрь 2024 года), юридическое лицо Kepler Software Inc с адресом в Сан-Франциско и три основателя: Sam Bhagwat (CEO), Abhi Aiyer (CTO) и Shane Thomas (CPO). Инвесторы там не названы. В профиле компании в каталоге Y Combinator (Startup Directory) годом основания указан 2024 год; дата публикации профиля не указана. В том же профиле местоположением компании указан Сан-Франциско.
 
 В посте на Hacker News компания пишет, что поддержана YC и основана командой создателей Gatsby. В видимом тексте главной страницы и страницы шаблонов этих сведений нет, но в микроразметке HTML главной страницы Mastra описана как фреймворк, созданный командой Gatsby.js, все три основателя связаны с Gatsby, а компания указана как участник Y Combinator.
 
@@ -65,10 +66,11 @@ last_verified: "2026-11-10"
 
 ## Пробелы
 
-Тип организации, численность команды, финансирование. Год основания, штаб-квартира и основатели указаны только в микроразметке HTML главной страницы, а не в видимом тексте.
+Тип организации, численность команды, финансирование. Основатели указаны только в микроразметке HTML главной страницы, а не в видимом тексте. Год основания (2024) и штаб-квартира (Сан-Франциско) подтверждены одним сторонним профилем (Y Combinator); других независимых источников для перекрёстной проверки нет.
 
 ## Источники
 
 1. https://mastra.ai — сайт компании (проверено 10.11.2026).
 2. https://mastra.ai/templates — страница шаблонов на сайте компании (проверено 10.11.2026).
 3. https://news.ycombinator.com/item?id=50339514 — пост компании в теме «Ask HN: Who is hiring? (November 2026)» (проверено 10.11.2026).
+4. https://www.ycombinator.com/companies/mastra — профиль компании в каталоге Y Combinator Startup Directory (проверено 05.12.2026).

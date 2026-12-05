@@ -4,8 +4,8 @@ name: Sunsave
 website: https://www.sunsave.energy/
 sector: ["энергетика: домашние солнечные панели и батареи (по сайту)", "финансирование установки без первого взноса в пакетах «Plus» (по сайту)"]
 organization_type: "группа из трёх юридических лиц (по сайту): Sunsave Group Limited; Sunsave UK Limited — кредитный посредник; Sunsave Energy Limited — кредитор; оба регулируются FCA; регистрационные данные не сверены"
-founded: "2022 (в посте: «Founded in 2022»; на сайте первая веха истории — 2022 год)"
-headquarters: "Лондон: в посте офис указан в Holborn (гибрид); по сайту регистрация в Covent Garden, Лондон"
+founded: "2022 (в посте: «Founded in 2022»; на сайте первая веха истории — 2022 год; по статьям Tech.eu, 2025 и UKTN, 2025)"
+headquarters: "Лондон (по статье UKTN, 2025): в посте офис указан в Holborn (гибрид); по сайту регистрация в Covent Garden, Лондон"
 technologies: ["не указано (стек не назван на сайте; в посте TypeScript, NestJS, React / Next.js, PostgreSQL, AWS — желательные навыки)"]
 open_source:
   license: не указано
@@ -26,9 +26,12 @@ sources:
   - {url: "https://www.sunsave.energy/sunsave-sona", kind: "сайт компании, Sunsave Sona", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50427924", kind: "пост компании на HN", accessed: "2026-11-10"}
   - {url: "https://www.sunsave.energy/robots.txt", kind: "сайт компании, robots.txt", accessed: "2026-11-10"}
-verification: сайт + пост
+  - {url: "https://tech.eu/2025/07/21/sunsave-raises-ps113m-to-scale-uks-first-solar-subscription-service/", kind: "независимая пресса: Tech.eu, 2025-07-21", accessed: "2026-12-05"}
+  - {url: "https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721", kind: "независимая пресса: UKTN (UK Tech News), 2025-07-21", accessed: "2026-12-05"}
+  - {url: "https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721", kind: "независимая пресса: UKTN (UK Tech News), 2025-07-21", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: []
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # Sunsave
@@ -39,7 +42,7 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-Группа из трёх юридических лиц (по сайту). Sunsave UK Limited — кредитный посредник, Sunsave Energy Limited — кредитор; оба регулируются FCA (по сайту). На странице «О компании» авторизация FCA датирована сентябрём 2023 года; на главной странице названы аккредитации MCS, Flexi-Orb, EPVS, RECC, NAPIT и TrustMark (на сайте; в реестрах не проверялось). Основана в 2022 году (в посте). Соучредители — Alick и Ben (на сайте). Автор поста руководит инженерией и data science.
+Группа из трёх юридических лиц (по сайту). Sunsave UK Limited — кредитный посредник, Sunsave Energy Limited — кредитор; оба регулируются FCA (по сайту). На странице «О компании» авторизация FCA датирована сентябрём 2023 года; на главной странице названы аккредитации MCS, Flexi-Orb, EPVS, RECC, NAPIT и TrustMark (на сайте; в реестрах не проверялось). Основана в 2022 году (в посте). Тот же год основания называет издание Tech.eu (2025). Его же приводит UKTN (UK Tech News, 2025). UKTN (2025) описывает Sunsave как компанию из Лондона («London-based»). Соучредители — Alick и Ben (на сайте). Автор поста руководит инженерией и data science.
 
 Команда: 80 человек (на странице «О компании») и «nearly 90 people» (в посте); цифры расходятся. Рост «more than 3x» за прошлый год (в посте; метрика не указана).
 
@@ -65,7 +68,7 @@ last_verified: "2026-11-10"
 
 ## Пробелы
 
-Регистрационные данные с сайта не сверены с реестрами, поэтому второго независимого источника нет. Цифры компании (численность команды, рост, финансирование, экономия клиентов, выплаты VPP), а также статус FCA и аккредитации взяты только с сайта и из поста и независимо не проверены. Адрес расходится: в посте офис в Holborn, по сайту регистрация в Covent Garden. Раздел /account запрещён в robots.txt и не запрашивался. Внешние ссылки на вакансии не открывались.
+Регистрационные данные с сайта не сверены с реестрами; независимая пресса (Tech.eu и UKTN, 2025) подтверждает только год основания и город. Цифры компании (численность команды, рост, финансирование, экономия клиентов, выплаты VPP), а также статус FCA и аккредитации взяты только с сайта и из поста и независимо не проверены. Адрес расходится: в посте офис в Holborn, по сайту регистрация в Covent Garden. Раздел /account запрещён в robots.txt и не запрашивался. Внешние ссылки на вакансии не открывались.
 
 ## Источники
 
@@ -77,5 +80,7 @@ last_verified: "2026-11-10"
 6. https://www.sunsave.energy/sunsave-sona — Sunsave Sona.
 7. https://news.ycombinator.com/item?id=50427924 — пост компании на HN.
 8. https://www.sunsave.energy/robots.txt — robots.txt сайта.
+9. https://tech.eu/2025/07/21/sunsave-raises-ps113m-to-scale-uks-first-solar-subscription-service/ — независимая пресса: Tech.eu, 21.07.2025.
+10. https://www.uktech.news/energy/solar-power-subscription-service-sunsave-scores-113m-round-20250721 — независимая пресса: UKTN (UK Tech News), 21.07.2025.
 
-Все страницы открыты 10.11.2026.
+Страницы 1–8 открыты 10.11.2026, страницы 9–10 — 05.12.2026.

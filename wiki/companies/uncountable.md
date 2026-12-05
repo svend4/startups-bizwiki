@@ -4,7 +4,7 @@ name: Uncountable
 website: https://www.uncountable.com
 sector: ["R&D для промышленных учёных в материалах, химии и науках о жизни (по посту)", "ИИ-платформа для разработки продуктов: ELN, LIMS, QMS, PLM (по сайту)"]
 organization_type: "SaaS-поставщик для корпоративных R&D-команд (по посту и сайту); юридическая форма не указана"
-founded: "не указано (в собранных источниках год основания не назван)"
+founded: "2016 (по статье MIT News, 2021)"
 headquarters: "Сан-Франциско, Калифорния, США (по сайту, в подвале страниц)"
 technologies: ["AWS", "AWS Bedrock", "AWS CloudFront", "REST API", "webhooks", "SAML v2", "SCIM", "Microsoft Purview", "Splunk", "Datadog"]
 open_source:
@@ -25,9 +25,10 @@ sources:
   - {url: "https://www.uncountable.com/hiring/hn", kind: "страница вакансий на сайте", accessed: "2026-11-22"}
   - {url: "https://www.uncountable.com/robots.txt", kind: "robots.txt сайта", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50341284", kind: "пост компании на HN", accessed: "2026-11-22"}
-verification: частично
+  - {url: "https://news.mit.edu/2021/uncountable-rd-0713", kind: "независимая пресса: MIT News, 2021-07-13", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["численность команды: в посте на HN — 200 человек, на странице вакансий на сайте — около 100; какая цифра актуальна, не проверено", "сертификаты SOC 2 Type II, ISO 27001 и ISO 22301:2019 (по странице безопасности на сайте; по реестрам не проверены)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Uncountable
@@ -38,7 +39,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-По сайту, клиенты — корпоративные R&D-команды. Среди названных на сайте клиентов: Behr, Cabot, Clariant, Cooper Standard и Beiersdorf. Соучредители по странице «Company»: Noel Hollingsworth (CEO), Jason Hirshman (CTO) и Will Tashman (CCO). Основатели учились в MIT и Stanford (со слов компании).
+По сайту, клиенты — корпоративные R&D-команды. Среди названных на сайте клиентов: Behr, Cabot, Clariant, Cooper Standard и Beiersdorf. Соучредители по странице «Company»: Noel Hollingsworth (CEO), Jason Hirshman (CTO) и Will Tashman (CCO). Основатели учились в MIT и Stanford (со слов компании). По статье MIT News (2021), Will Tashman и Noel Hollingsworth основали компанию в 2016 году.
 
 Численность: в посте на HN сказано, что команда выросла со 100 до 200 человек за год; на странице вакансий на сайте — около 100 человек. На той же странице вакансий компания называет себя прибыльной (со слов компании).
 
@@ -65,9 +66,9 @@ last_verified: "2026-11-22"
 
 ## Пробелы
 
-- Год основания, юридическая форма и владельцы не указаны.
+- Юридическая форма и владельцы не указаны.
 - Расхождения: места работы (пост: NY, SF, London, Toronto; сайт: SF, NYC, London, Munich); роли (пост — одна, сайт — четыре).
-- Независимого источника (реестр, пресса) нет, поэтому проверка «частично». Идентичность опирается на ссылку из поста; robots.txt ограничивает только адреса с «_page=», их не открывали.
+- Независимый источник — статья MIT News (2021) о годе основания; остальные сведения опираются на сайт и пост. Идентичность опирается на ссылку из поста; robots.txt ограничивает только адреса с «_page=», их не открывали.
 - В собранных источниках нет страницы engineering.uncountable.com (ссылка из поста) и страниц кейсов; цифры по кейсам взяты из анонсов на главной и на странице платформы. ID поста и название треда взяты из задания; в тексте поста их нет.
 
 ## Источники
@@ -80,3 +81,4 @@ last_verified: "2026-11-22"
 5. https://www.uncountable.com/hiring/hn — вакансии.
 6. https://www.uncountable.com/robots.txt — robots.txt.
 7. https://news.ycombinator.com/item?id=50341284 — пост на HN.
+8. https://news.mit.edu/2021/uncountable-rd-0713 — статья MIT News (2021).

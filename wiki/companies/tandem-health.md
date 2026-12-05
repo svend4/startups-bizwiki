@@ -4,8 +4,8 @@ name: Tandem Health
 website: https://tandemhealth.ai/
 sector: ["здравоохранение: ИИ-ассистент для клиницистов (по сайту и посту)", "медтех: ИИ-документация и поддержка клинических решений (по сайту)"]
 organization_type: "коммерческая компания: платные тарифы и привлечённое финансирование (по сайту); полная юридическая форма в собранных данных не указана (в футере — «Tandem Health AB»)"
-founded: "2023, август (по сайту: «Founded: August 2023» на странице карьеры)"
-headquarters: "не указано (по сайту: офисы в Стокгольме, Лондоне, Париже, Мадриде, Мюнхене и других городах; в посте работа очная, в Стокгольме)"
+founded: "2023, август (по сайту: «Founded: August 2023» на странице карьеры; по статье The Next Web, 2026)"
+headquarters: "Стокгольм, Швеция (по статье The Next Web, 2026)"
 technologies: ["AI Scribe (по сайту)", "Coding Assistant (по сайту)", "Clinical Decision Support (по сайту)", "ICD-10 и SNOMED (по сайту)", "стек разработки не указан (в посте и на сайте)"]
 open_source:
   license: не указано
@@ -24,9 +24,11 @@ sources:
   - {url: "https://tandemhealth.ai/product/overview", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://tandemhealth.ai/product/pricing", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50339383", kind: "пост компании на HN", accessed: "2026-11-22"}
-verification: сайт + пост
+  - {url: "https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund", kind: "независимая пресса: The Next Web, 2026-09-15", accessed: "2026-12-05"}
+  - {url: "https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund", kind: "независимая пресса: The Next Web, 2026-09-15", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["раунд «$100M Series B» (в посте); на сайте «Raised: $160M», раунд не назван", "охват «14 European markets» и «most of the NHS» (в посте); на сайте «more than 10 European markets»", "экономия «5-10 minutes per patient» (в посте)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Tandem Health
@@ -37,7 +39,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-Основатели по сайту: Lukas Saari (CEO), Oscar Boldt-Christmas (CCO) и Oliver Åstrand (CTO), все соучредители. Основана в августе 2023 года (по сайту). Сотрудников 200+, из них 100 клиницистов (по сайту; со слов компании). Инвесторы по сайту: Scaleup Europe Fund, Northzone, Kinnevik.
+Основатели по сайту: Lukas Saari (CEO), Oscar Boldt-Christmas (CCO) и Oliver Åstrand (CTO), все соучредители. Основана в августе 2023 года (по сайту). По статье The Next Web (2026), Lukas Saari основал Tandem в 2023 году вместе с Oliver Åstrand и Oscar Boldt-Christmas. The Next Web (2026) называет компанию «Stockholm-based», то есть со штаб-квартирой в Стокгольме; страна в этой фразе прямо не названа. Сотрудников 200+, из них 100 клиницистов (по сайту; со слов компании). Инвесторы по сайту: Scaleup Europe Fund, Northzone, Kinnevik.
 
 ## Чем занимаются
 
@@ -61,7 +63,7 @@ last_verified: "2026-11-22"
 
 ## Пробелы
 
-Штаб-квартира не указана. В футере сайта — «Tandem Health AB»; полная юридическая форма и регистрационный номер в собранных данных не указаны. На сайте расходятся числа: «more than 10 European cities» при восьми городах в списке; «more than 130» и «over 100» интеграций. Номер «3022» рядом с CE не расшифрован. Сами сертификаты MDR и ISO не проверялись, текст статьи в JMIR Medical Informatics не просматривался. Реестр, пресса и репозитории не проверялись; доска вакансий не открывалась.
+В футере сайта — «Tandem Health AB»; полная юридическая форма и регистрационный номер в собранных данных не указаны. На сайте расходятся числа: «more than 10 European cities» при восьми городах в списке; «more than 130» и «over 100» интеграций. Номер «3022» рядом с CE не расшифрован. Сами сертификаты MDR и ISO не проверялись, текст статьи в JMIR Medical Informatics не просматривался. Реестр и репозитории не проверялись; из прессы учтена только статья The Next Web (2026) о годе основания и штаб-квартире; доска вакансий не открывалась.
 
 ## Источники
 
@@ -71,3 +73,4 @@ last_verified: "2026-11-22"
 4. https://tandemhealth.ai/product/overview — сайт компании (проверено 22.11.2026).
 5. https://tandemhealth.ai/product/pricing — сайт компании (проверено 22.11.2026).
 6. https://news.ycombinator.com/item?id=50339383 — пост компании на HN (проверено 22.11.2026).
+7. https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund — независимая пресса: The Next Web, 15.09.2026 (проверено 05.12.2026).

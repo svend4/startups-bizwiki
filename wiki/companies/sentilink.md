@@ -4,7 +4,7 @@ name: SentiLink
 website: https://www.sentilink.com/
 sector: ["финтех: защита от мошенничества с личностью (по сайту и посту)", "ИИ и машинное обучение для детекции мошенничества (по сайту и посту)"]
 organization_type: "коммерческая компания: продукты для банков и финтеха, запрос демо на сайте (по сайту); юридическая форма не указана"
-founded: "2017 (по сайту: «SentiLink was launched in 2017»)"
+founded: "2017 (по сайту: «SentiLink was launched in 2017»; по статье TechCrunch, 2021)"
 headquarters: "офисы в США (по сайту): Остин, Чикаго, Лос-Анджелес, Нью-Йорк, Сан-Франциско, Сиэтл (Беллвью); в Индии: Бенгалуру и Гургаон (Дели); штаб-квартира не указана"
 technologies: ["Python", "Go", "Rust", "Scala", "PostgreSQL", "Snowflake", "Kafka", "Redis", "Terraform", "Kubernetes", "XGBoost", "PyTorch"]
 open_source:
@@ -24,9 +24,11 @@ sources:
   - {url: "https://www.sentilink.com/product/overview", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://www.sentilink.com/product/synthetic", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50370932", kind: "пост компании на HN", accessed: "2026-11-22"}
-verification: сайт + пост
+  - {url: "https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/", kind: "независимая пресса: TechCrunch, 2021-08-05", accessed: "2026-12-05"}
+  - {url: "https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/", kind: "независимая пресса: TechCrunch, 2021-08-05", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: []
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # SentiLink
@@ -37,7 +39,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-Сайт называет 2017 год запуском. Соучредители, по сайту, — Naftali Harris (соучредитель и CEO) и Max Blumenfeld; оба были ранними сотрудниками Affirm. Отзывы на сайте оставили сотрудники компаний Citizens, Current, Cherry, Concora Credit и Cardless. Советники, по странице «О компании», — бывшие руководители HSBC, TransUnion, Discover и других компаний; один советник указан на действующей должности в BCG. Пост называет инвесторами Craft Ventures, Andreessen Horowitz, NYCA и Max Levchin; поддержку основателя Affirm Max Levchin упоминает и страница карьеры. Страница карьеры называет награды Forbes Fintech 50 (2023–2025) и FICO Decision Award 2026 (со слов компании).
+Сайт называет 2017 год запуском. TechCrunch (2021) пишет, что Naftali Harris и Max Blumenfeld основали SentiLink в середине 2017 года. В той же статье TechCrunch (2021) компания названа базирующейся в Сан-Франциско («San Francisco-based»); прямо о штаб-квартире там не сказано. Соучредители, по сайту, — Naftali Harris (соучредитель и CEO) и Max Blumenfeld; оба были ранними сотрудниками Affirm. Отзывы на сайте оставили сотрудники компаний Citizens, Current, Cherry, Concora Credit и Cardless. Советники, по странице «О компании», — бывшие руководители HSBC, TransUnion, Discover и других компаний; один советник указан на действующей должности в BCG. Пост называет инвесторами Craft Ventures, Andreessen Horowitz, NYCA и Max Levchin; поддержку основателя Affirm Max Levchin упоминает и страница карьеры. Страница карьеры называет награды Forbes Fintech 50 (2023–2025) и FICO Decision Award 2026 (со слов компании).
 
 ## Чем занимаются
 
@@ -59,7 +61,7 @@ last_verified: "2026-11-22"
 
 ## Пробелы
 
-Штаб-квартира не указана. Роли в посте только для США, поэтому индийских вакансий карточка не приписывает, хотя офисы в Индии названы на сайте. Доска вакансий на Ashby не открывалась; на странице карьеры открытые позиции не перечислены. Дата основания, клиенты и награды взяты только с сайта; реестры и пресса в источниках карточки не использовались, поэтому проверка велась по сайту и посту.
+Штаб-квартира на сайте не указана; TechCrunch (2021) называет компанию базирующейся в Сан-Франциско, но это не прямое указание на штаб-квартиру, и статья может быть устаревшей. Роли в посте только для США, поэтому индийских вакансий карточка не приписывает, хотя офисы в Индии названы на сайте. Доска вакансий на Ashby не открывалась; на странице карьеры открытые позиции не перечислены. Клиенты и награды взяты только с сайта; год основания подтверждён статьёй TechCrunch (2021), других публикаций прессы и реестров в источниках карточки нет.
 
 ## Источники
 
@@ -69,3 +71,4 @@ last_verified: "2026-11-22"
 4. https://www.sentilink.com/product/overview — обзор продуктов (проверено 22.11.2026).
 5. https://www.sentilink.com/product/synthetic — Synthetic Fraud Score (проверено 22.11.2026).
 6. https://news.ycombinator.com/item?id=50370932 — пост компании на HN (проверено 22.11.2026).
+7. https://techcrunch.com/2021/08/05/ex-affirm-risk-leaders-raise-70m-for-sentilink-an-identity-verification-startup/ — TechCrunch, 05.08.2021, независимая пресса (проверено 05.12.2026).

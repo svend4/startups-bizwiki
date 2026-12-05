@@ -4,7 +4,7 @@ name: ChainSecurity
 website: https://chainsecurity.com
 sector: ["безопасность блокчейнов", "аудит смарт-контрактов"]
 organization_type: "юридическое название — Decentralized Security AG (по сайту); форма собственности не указана"
-founded: "работает с 2017 года (сайт: «Since 2017»); дата основания не указана"
+founded: "работает с 2017 года (сайт: «Since 2017»; по статье Startupticker.ch, 2019: основана в 2017 году); дата основания не указана"
 headquarters: "Цюрих, Швейцария"
 technologies: ["Solana"]
 open_source:
@@ -20,9 +20,10 @@ hiring:
 sources:
   - {url: "https://chainsecurity.com/", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50380439", kind: "пост компании на HN", accessed: "2026-11-10"}
-verification: сайт + пост
+  - {url: "https://startupticker.ch/en/news/swiss-startup-identifies-security-flaws-in-ethereum", kind: "независимая пресса: Startupticker.ch, 2019-01-21", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["ей доверяют более 100 блокчейн-компаний и крупных корпораций (в посте)", "«молодая компания» (в посте; расходится с «Since 2017» на сайте)"]
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # ChainSecurity
@@ -33,7 +34,7 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-По сайту, юридическое название компании — Decentralized Security AG, офис — в Цюрихе (адрес указан в выходных данных сайта; в карточке указан только город). Сайт пишет «Since 2017»: компания работает с 2017 года. Дата основания на главной странице не указана.
+По сайту, юридическое название компании — Decentralized Security AG, офис — в Цюрихе (адрес указан в выходных данных сайта; в карточке указан только город). Сайт пишет «Since 2017»: компания работает с 2017 года. Дата основания на главной странице не указана. Год подтверждает независимый источник: по статье Startupticker.ch (2019), компания основана в 2017 году.
 
 Основатели и инвесторы на главной странице не указаны. Пост утверждает, что эксперты компании — из университетов ETH Zurich, EPFL Lausanne и других.
 
@@ -70,3 +71,4 @@ last_verified: "2026-11-10"
 
 1. https://chainsecurity.com/ — сайт компании (проверено 10.11.2026).
 2. https://news.ycombinator.com/item?id=50380439 — пост компании (проверено 10.11.2026).
+3. https://startupticker.ch/en/news/swiss-startup-identifies-security-flaws-in-ethereum — статья Startupticker.ch, 21.01.2019 (проверено 05.12.2026).

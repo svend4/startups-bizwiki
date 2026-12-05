@@ -4,8 +4,8 @@ name: Coder
 website: https://coder.com/
 sector: ["инструменты разработчика: среды разработки на собственной инфраструктуре (по сайту)", "ИИ-агенты для разработки ПО (по посту и сайту)"]
 organization_type: "коммерческая компания по сайту: платные тарифы Premium и AI Premium; юридическая форма не указана"
-founded: "не указано (в подвале сайта только © 2026, это год авторских прав)"
-headquarters: "не указано (на карьерной странице сайта: офисы в Остине, Сан-Франциско и Лондоне)"
+founded: "2017 (по профилю Contrary Research, 2026; косвенно — по статье Built In Austin, 2018)"
+headquarters: "Остин, Техас, США (по профилю Contrary Research, 2026)"
 technologies: ["Terraform", "MCP", "Dev Containers", "VS Code", "JetBrains", "Backstage"]
 open_source:
   license: не указано
@@ -26,20 +26,23 @@ sources:
   - {url: "https://coder.com/solutions/ai-governance", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50360244", kind: "пост компании на HN", accessed: "2026-11-22"}
   - {url: "https://coder.com/robots.txt", kind: "robots.txt сайта", accessed: "2026-11-22"}
-verification: частично
+  - {url: "https://research.contrary.com/company/coder", kind: "профиль (сторонняя база): Contrary Research, обновлён 2026-10-23", accessed: "2026-12-05"}
+  - {url: "https://research.contrary.com/company/coder", kind: "профиль (сторонняя база): Contrary Research, обновлён 2026-10-23", accessed: "2026-12-05"}
+  - {url: "https://builtin.com/articles/new-startup-coder-moves-coding-cloud", kind: "независимая пресса: Built In Austin, 2018-12-04", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["100k+ звёзд на GitHub у OSS-продукта (в посте); «+100k» сообщества (на сайте)", "изолированные среды, управляемые политиками, повышают продуктивность и снижают облачные расходы и риски данных (в посте)", "SOC 2 Type II (в подвале сайта; отчёт не проверен)", "кейсы на сайте: оборонная организация США с 2 500+ разработчиками, Dropbox, Palantir, Discord (со слов компании)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Coder
 
 > **Почему в выборке:** сфера инструментов разработчика: среды разработки и ИИ-агенты для написания кода.
 
-**Coder** — компания, которая по сайту предлагает среды разработки и ИИ-агентов на инфраструктуре заказчика. В посте она называет себя «AI software development company». Год основания, штаб-квартира и юридическое лицо не установлены.
+**Coder** — компания, которая по сайту предлагает среды разработки и ИИ-агентов на инфраструктуре заказчика. В посте она называет себя «AI software development company». Год основания и штаб-квартира известны по сторонним источникам (см. «Кто они»); юридическое лицо не установлено.
 
 ## Кто они
 
-Соосновители — Ammar Bandukwala и Kyle Carberry, CEO — Josh Epstein (по сайту, страница «О компании»). Год основания на сайте не указан: «© 2026» в подвале — год авторских прав. Офисы — в Остине, Сан-Франциско и Лондоне (карьерная страница); штаб-квартира не названа. Платные тарифы: Premium и AI Premium.
+Соосновители — Ammar Bandukwala и Kyle Carberry, CEO — Josh Epstein (по сайту, страница «О компании»). Год основания на сайте не указан: «© 2026» в подвале — год авторских прав. По профилю Contrary Research (обновлён в 2026 году), Coder основана в Остине (Техас) в 2017 году. Статья Built In Austin (2018) подтверждает год косвенно: в ней сказано, что в 2017 году основатели взялись за новый проект, который в следующем предложении назван Coder. Офисы — в Остине, Сан-Франциско и Лондоне (карьерная страница); на сайте штаб-квартира не названа, а профиль Contrary Research (2026) указывает штаб-квартиру в Остине, Техас. Платные тарифы: Premium и AI Premium.
 
 ## Чем занимаются
 
@@ -74,3 +77,5 @@ last_verified: "2026-11-22"
 6. https://coder.com/solutions/ai-governance — сайт, «Coder AI Governance».
 7. https://news.ycombinator.com/item?id=50360244 — пост компании на HN.
 8. https://coder.com/robots.txt — robots.txt сайта.
+9. https://research.contrary.com/company/coder — профиль в сторонней базе Contrary Research (обновлён в 2026 году): год основания и штаб-квартира.
+10. https://builtin.com/articles/new-startup-coder-moves-coding-cloud — независимая пресса: Built In Austin, 2018.

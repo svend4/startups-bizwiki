@@ -4,8 +4,8 @@ name: PostHog
 website: "https://posthog.com"
 sector: ["продуктовая аналитика и связанные инструменты (Product Analytics, Session Replay, Error Tracking, Feature Flags, Experiments)"]
 organization_type: не указано
-founded: "2020 (по странице About: набор Y Combinator W20 и запуск MVP на Hacker News в 2020 году; по странице карьеры: два сооснователя)"
-headquarters: "не указано (в посте: полностью удалённая команда)"
+founded: "2020 (по странице About: набор Y Combinator W20 и запуск MVP на Hacker News в 2020 году; по странице карьеры: два сооснователя; по профилю в справочнике Y Combinator, дата публикации не указана)"
+headquarters: "Сан-Франциско (по профилю в справочнике Y Combinator, поле «Location», дата публикации не указана; в посте: полностью удалённая команда)"
 technologies: []
 open_source:
   license: не указано
@@ -22,9 +22,11 @@ sources:
   - {url: "https://posthog.com/about", kind: "страница «About»", accessed: "2026-11-10"}
   - {url: "https://posthog.com/careers", kind: "страница карьеры", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50338907", kind: "пост компании на HN", accessed: "2026-11-10"}
+  - {url: "https://www.ycombinator.com/companies/posthog", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
+  - {url: "https://www.ycombinator.com/companies/posthog", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: "сайт"
 unverified_claims: []
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # PostHog
@@ -35,9 +37,9 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-По странице About, PostHog прошла программу Y Combinator (набор W20) и в 2020 году запустила MVP на Hacker News. Со-CEO, по странице About: James Hawkins (там же назван сооснователем) и Tim Glaser; на странице карьеры James Hawkins называет себя одним из двух сооснователей.
+По странице About, PostHog прошла программу Y Combinator (набор W20) и в 2020 году запустила MVP на Hacker News. Со-CEO, по странице About: James Hawkins (там же назван сооснователем) и Tim Glaser; на странице карьеры James Hawkins называет себя одним из двух сооснователей. Профиль PostHog в справочнике Y Combinator (Startup Directory; дата публикации не указана) также называет годом основания 2020.
 
-По сайту, более 500 000 команд используют продукт; по странице карьеры, в компании более 230 человек. Инвесторы и штаб-квартира на сайте не указаны. Публичный handbook упоминается в посте и на сайте; его содержимое в эту карточку не включено.
+По сайту, более 500 000 команд используют продукт; по странице карьеры, в компании более 230 человек. Инвесторы и штаб-квартира на сайте не указаны. В профиле в справочнике Y Combinator (Startup Directory; дата публикации не указана) местоположение компании указано как Сан-Франциско; это поле справочника, а не прямое указание штаб-квартиры, а команда, по посту, работает полностью удалённо. Публичный handbook упоминается в посте и на сайте; его содержимое в эту карточку не включено.
 
 ## Прозрачность (по посту)
 
@@ -55,7 +57,7 @@ last_verified: "2026-11-10"
 
 ## Пробелы
 
-Стек, лицензия и репозиторий, штаб-квартира, инвесторы.
+Стек, лицензия и репозиторий, инвесторы.
 
 ## Источники
 

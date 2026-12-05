@@ -4,8 +4,8 @@ name: Thunder Compute
 website: https://www.thundercompute.com
 sector: ["облачная инфраструктура: GPU-инстансы для разработчиков (по сайту)", "GPU-песочницы для агентов, RL-задач и оценок (по сайту)"]
 organization_type: "не указано в собранных источниках (сайт описывает продукты и цены; юридическая форма не названа)"
-founded: "не указано (точной даты на сайте нет)"
-headquarters: "офис в Сан-Франциско, Калифорния (по сайту, страница карьеры)"
+founded: "2022 (по профилю в каталоге Y Combinator Startup Directory)"
+headquarters: "офис в Сан-Франциско, Калифорния (по сайту, страница карьеры; по профилю в каталоге Y Combinator Startup Directory)"
 technologies: ["C++ (в посте)", "CUDA", "Python SDK", "REST API", "MCP-сервер", "CLI", "расширение для VS Code", "Ubuntu-микровиртуальные машины"]
 open_source:
   license: не указано
@@ -25,9 +25,11 @@ sources:
   - {url: "https://www.thundercompute.com/products/instances", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://www.thundercompute.com/products/sandboxes", kind: "сайт компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50340438", kind: "пост компании на HN", accessed: "2026-11-22"}
+  - {url: "https://www.ycombinator.com/companies/thunder-compute", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
+  - {url: "https://www.ycombinator.com/companies/thunder-compute", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: частично
 unverified_claims: ["в посте: участник YC S24", "в посте: сумма Series A «$17.5M+» (блог: $13 млн)", "в посте: $3.3M в бонусном пуле", "в посте: Brian — CTO компании", "в посте: системное ПО написали «с нуля»", "со слов соучредителя в блоге: более 10 000 пользователей запускали нагрузки на виртуализированных GPU", "блог: более $200 млрд простаивающих мощностей; загрузка GPU 5% по Cast AI (внешние данные)", "сайт: инстансы до 68% дешевле AWS; «самые конкурентные» цены на песочницы (сравнение компании)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Thunder Compute
@@ -38,7 +40,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-По сайту, продукт рассчитан на разработчиков и агентов. Соучредитель Carl Peterson назван в блоге о раунде Series A на $13 млн: раунд возглавил Matrix Partners, участвовали Y Combinator и CEAS Investments. По словам соучредителя в блоге, более 10 000 пользователей запускали нагрузки на виртуализированных GPU (самоотчёт, не проверено). Год основания и юридическая форма не указаны; юридический адрес не найден. Офис — в Сан-Франциско, команда работает там очно (по сайту).
+По сайту, продукт рассчитан на разработчиков и агентов. Соучредитель Carl Peterson назван в блоге о раунде Series A на $13 млн: раунд возглавил Matrix Partners, участвовали Y Combinator и CEAS Investments. По словам соучредителя в блоге, более 10 000 пользователей запускали нагрузки на виртуализированных GPU (самоотчёт, не проверено). Юридическая форма не указана; юридический адрес не найден. Год основания на сайте не указан; в профиле компании в каталоге Y Combinator (Startup Directory) указан 2022 год (данные профиля заполняет сама компания). Офис — в Сан-Франциско, команда работает там очно (по сайту). Профиль в каталоге Y Combinator (Startup Directory) также указывает местоположение — Сан-Франциско.
 
 ## Чем занимаются
 
@@ -76,3 +78,4 @@ last_verified: "2026-11-22"
 5. https://www.thundercompute.com/products/instances — инстансы (проверено 22.11.2026).
 6. https://www.thundercompute.com/products/sandboxes — песочницы (проверено 22.11.2026).
 7. https://news.ycombinator.com/item?id=50340438 — пост на HN (проверено 22.11.2026).
+8. https://www.ycombinator.com/companies/thunder-compute — профиль в каталоге Y Combinator (Startup Directory) (проверено 05.12.2026).

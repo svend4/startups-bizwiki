@@ -5,7 +5,7 @@ website: "https://www.proximafusion.com"
 sector: ["термоядерная энергетика", "стеллараторы"]
 organization_type: "частная компания (Proxima Fusion GmbH)"
 founded: не указано
-headquarters: "Мюнхен (юридический адрес); команды в Мюнхене, Цюрихе и Оксфорде (в посте)"
+headquarters: "Мюнхен (юридический адрес; по статьям TechCrunch, 2024, и TNW, 2024); команды в Мюнхене, Цюрихе и Оксфорде (в посте)"
 registration: "HRB 283423, суд Мюнхена (по выходным данным сайта)"
 managing_directors: ["Francesco Sciortino", "Lucio Milanese"]
 technologies: ["Python", "Linux", "Kubernetes", "Ray", "Dask", "HPC"]
@@ -22,9 +22,11 @@ hiring:
 sources:
   - {url: "https://www.proximafusion.com/", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50349037", kind: "пост компании на HN", accessed: "2026-11-10"}
-verification: сайт + пост
+  - {url: "https://techcrunch.com/2024/04/09/proxima-fusion-raises-21m-to-build-on-its-stellarator-approach-to-nuclear-fusion/", kind: "независимая пресса: TechCrunch, 2024-04-09", accessed: "2026-12-05"}
+  - {url: "https://thenextweb.com/news/german-startup-max-planck-proxima-fusion-stellarator", kind: "независимая пресса: TNW (The Next Web), 2024-04-10", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["первый спин-офф Института физики плазмы Макса Планка, основанный на Wendelstein 7-X (в посте)", "€650 млн+ привлечено (в посте)", "команды в Мюнхене, Цюрихе и Оксфорде (в посте)"]
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # Proxima Fusion
@@ -36,6 +38,8 @@ last_verified: "2026-11-10"
 ## Кто они
 
 Юридическое лицо — Proxima Fusion GmbH, зарегистрированная в Мюнхене: HRB 283423 по выходным данным сайта. Этот номер можно проверить в торговом реестре. Управляющие директора, по сайту: Francesco Sciortino и Lucio Milanese. Год основания на сайте не указан.
+
+TechCrunch в статье 2024 года называет Proxima Fusion мюнхенской компанией. TNW (The Next Web) в статье 2024 года также пишет о ней как о компании из Мюнхена.
 
 Пост утверждает, что компания — первый спин-офф Института физики плазмы Макса Планка, основанный на установке Wendelstein 7-X, с более чем €650 млн привлечённых средств и командами в Мюнхене, Цюрихе и Оксфорде. В собранной выжимке сайта этого не найдено.
 
@@ -67,3 +71,5 @@ last_verified: "2026-11-10"
 
 1. https://www.proximafusion.com/ — сайт компании (проверено 10.11.2026).
 2. https://news.ycombinator.com/item?id=50349037 — пост компании (проверено 10.11.2026).
+3. https://techcrunch.com/2024/04/09/proxima-fusion-raises-21m-to-build-on-its-stellarator-approach-to-nuclear-fusion/ — независимая пресса: TechCrunch, 09.04.2024 (проверено 05.12.2026).
+4. https://thenextweb.com/news/german-startup-max-planck-proxima-fusion-stellarator — независимая пресса: TNW (The Next Web), 10.04.2024 (проверено 05.12.2026).

@@ -4,8 +4,8 @@ name: Reducto
 website: https://reducto.ai
 sector: ["обработка документов для ИИ-систем"]
 organization_type: "частная компания (на сайте: $108 млн всего, раунд B — $75 млн, лид — a16z)"
-founded: не указано
-headquarters: "не указано (в посте: очная работа в Сан-Франциско)"
+founded: "2023 (по статье Fortune, 2025; по профилю в каталоге Y Combinator)"
+headquarters: "Сан-Франциско, США (по профилю в каталоге Y Combinator)"
 technologies: ["REST API (OpenAPI 3.1)", "SDK для Python, Node.js (TypeScript) и Go", "MCP", "собственные модели и модели сторонних провайдеров"]
 open_source:
   license: "не указано в собранных источниках"
@@ -20,9 +20,12 @@ hiring:
 sources:
   - {url: "https://reducto.ai", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50341662", kind: "пост компании на HN", accessed: "2026-11-10"}
+  - {url: "https://fortune.com/2025/04/25/exclusive-reducto-ai-document-parsing-startup-raises-24-5-million-series-a-led-by-benchmark/", kind: "независимая пресса: Fortune (Term Sheet), 2025-04-25", accessed: "2026-12-05"}
+  - {url: "https://www.ycombinator.com/companies/reducto", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
+  - {url: "https://www.ycombinator.com/companies/reducto", kind: "профиль (сторонняя база): Y Combinator (Startup Directory)", accessed: "2026-12-05"}
 verification: сайт
 unverified_claims: ["рост выручки в 8 раз год к году (в посте)"]
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # Reducto
@@ -33,7 +36,7 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-По сайту, аудитория компании — ИИ-команды, которым нужна производительность в масштабе крупных организаций. На главной странице сайта размещены логотипы клиентов, среди которых Harvey, Scale AI и Vanta. Там же сказано, что Reducto доверяют в отраслях, где важна точность: в финансах, здравоохранении, праве и других. Год основания и основатели на сайте не указаны.
+По сайту, аудитория компании — ИИ-команды, которым нужна производительность в масштабе крупных организаций. На главной странице сайта размещены логотипы клиентов, среди которых Harvey, Scale AI и Vanta. Там же сказано, что Reducto доверяют в отраслях, где важна точность: в финансах, здравоохранении, праве и других. Год основания и основатели на сайте не указаны. По статье Fortune (2025), Reducto основана в 2023 году. В профиле компании в каталоге Y Combinator год основания также указан как 2023. Там же местоположением компании указан Сан-Франциско (страна в этом поле не названа; США следуют из адресов вакансий на той же странице, а сами поля профиля обычно заполняет компания).
 
 Инвесторы по сайту: a16z (лид раунда B, $75 млн), Benchmark (лид раунда A, $24,5 млн) и First Round (лид посевного раунда, $8,4 млн); всего, по заметке на сайте от 14.10.2025, привлечено $108 млн.
 
@@ -64,9 +67,11 @@ last_verified: "2026-11-10"
 
 ## Пробелы
 
-Год основания, штаб-квартира (в посте указана только очная работа в Сан-Франциско), основатели, стек бэкенда, лицензия SDK.
+Основатели, стек бэкенда, лицензия SDK.
 
 ## Источники
 
 1. https://reducto.ai — сайт компании (проверено 10.11.2026).
 2. https://news.ycombinator.com/item?id=50341662 — пост компании (проверено 10.11.2026).
+3. https://fortune.com/2025/04/25/exclusive-reducto-ai-document-parsing-startup-raises-24-5-million-series-a-led-by-benchmark/ — статья Fortune от 25.04.2025 (проверено 05.12.2026).
+4. https://www.ycombinator.com/companies/reducto — профиль компании в каталоге Y Combinator (проверено 05.12.2026).

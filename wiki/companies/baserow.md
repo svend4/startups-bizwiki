@@ -25,9 +25,10 @@ sources:
   - {url: "https://baserow.io/pricing", kind: "тарифы на сайте компании", accessed: "2026-11-22"}
   - {url: "https://baserow.io/product/database", kind: "страница продукта на сайте компании", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50345251", kind: "пост компании на HN", accessed: "2026-11-22"}
+  - {url: "https://techcrunch.com/2022/07/05/baserow-challenges-airtable-with-an-open-source-no-code-database-platform/", kind: "независимая пресса: TechCrunch, 2022-07-05", accessed: "2026-12-05"}
 verification: сайт + пост
 unverified_claims: ["число пользователей: «200,000+ active users» на главной и «50,000+ teams and individuals» на странице «О компании» и на странице продукта (со слов компании; цифры расходятся)", "соответствие GDPR, HIPAA и SOC 2 Type II (на сайте; сертификаты не проверены)", "посевной раунд в 2022 году (на странице «О компании»; сумма и инвесторы не названы)", "полная занятость «Full-time» и гибкий график «flexible hours» (только в посте)", "конкурентная зарплата и опционы «stock options» (в посте и на сайте; сумма не названа)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Baserow
@@ -38,7 +39,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-По сайту, компания полностью удалённая: команда живёт в 12 странах. Проект начат как побочный в 2019 году; год основания на странице «О компании» — 2020.
+По сайту, компания полностью удалённая: команда живёт в 12 странах. Проект начат как побочный в 2019 году; год основания на странице «О компании» — 2020. По статье TechCrunch (2022), компания официально основана в Амстердаме; слово «штаб-квартира» в статье не употреблено, поэтому штаб-квартиру это прямо не подтверждает.
 
 ## Чем занимаются
 
@@ -73,3 +74,4 @@ last_verified: "2026-11-22"
 5. https://baserow.io/pricing — тарифы (проверено 22.11.2026).
 6. https://baserow.io/product/database — страница продукта (проверено 22.11.2026).
 7. https://news.ycombinator.com/item?id=50345251 — пост компании на HN (проверено 22.11.2026).
+8. https://techcrunch.com/2022/07/05/baserow-challenges-airtable-with-an-open-source-no-code-database-platform/ — статья TechCrunch, 2022 (проверено 05.12.2026).

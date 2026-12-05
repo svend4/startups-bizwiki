@@ -4,8 +4,8 @@ name: Sumble
 website: https://sumble.com
 sector: ["B2B-данные для продаж (граф компаний)", "GTM-аналитика"]
 organization_type: "компания; юридическое название Sumble, Inc. (по микроразметке JSON-LD в HTML сайта, в видимом тексте не указано); в посте: «newco от основателей Kaggle»"
-founded: не указано
-headquarters: не указано
+founded: "2022 (по профилю CB Insights)"
+headquarters: "Сан-Франциско, Калифорния, США (по статье TechCrunch, 2025; по профилю CB Insights)"
 technologies: ["API", "MCP", "интеграции с CRM и хранилищами данных"]
 open_source:
   license: "не указано на сайте"
@@ -21,9 +21,12 @@ sources:
   - {url: "https://sumble.com", kind: "сайт компании", accessed: "2026-11-10"}
   - {url: "https://apply.workable.com/sumble-inc/", kind: "страница вакансий (ссылка с сайта)", accessed: "2026-11-10"}
   - {url: "https://news.ycombinator.com/item?id=50342433", kind: "пост компании на HN", accessed: "2026-11-10"}
+  - {url: "https://techcrunch.com/2025/10/22/sumble-emerges-from-stealth-with-38-5m-to-bring-ai-powered-context-to-sales-intelligence/", kind: "независимая пресса: TechCrunch, 2025-10-22", accessed: "2026-12-05"}
+  - {url: "https://www.cbinsights.com/company/sumble", kind: "профиль (сторонняя база): CB Insights", accessed: "2026-12-05"}
+  - {url: "https://www.cbinsights.com/company/sumble", kind: "профиль (сторонняя база): CB Insights", accessed: "2026-12-05"}
 verification: сайт
 unverified_claims: ["основатели — создатели Kaggle", "команда из 35 человек", "$38,5 млн от Coatue, Canaan и Square Peg Capital (в посте есть ссылка на TechCrunch)", "«Сильный product-market fit» (пост)", "«ранняя выручка» (пост)"]
-last_verified: "2026-11-10"
+last_verified: "2026-12-05"
 ---
 
 # Sumble
@@ -34,7 +37,7 @@ last_verified: "2026-11-10"
 
 ## Кто они
 
-По сайту, аудитория — команды продаж, роста, RevOps и GTM (go-to-market), которые продают в технические и сложные аккаунты. Названия ниже приведены по подписям логотипов и ссылкам на страницы кейсов на сайте. Логотипы на сайте — в том числе Databricks, Atlan, Figma, Fireworks AI, Omni, Snyk, Modal, Prophecy, CodeRabbit, Nooks. Подробные кейсы — Atlan, Omni и Nooks. Wells Fargo упомянут в FAQ как пример аккаунта, а не как клиент. Год основания, штаб-квартира и инвесторы на сайте не указаны.
+По сайту, аудитория — команды продаж, роста, RevOps и GTM (go-to-market), которые продают в технические и сложные аккаунты. Названия ниже приведены по подписям логотипов и ссылкам на страницы кейсов на сайте. Логотипы на сайте — в том числе Databricks, Atlan, Figma, Fireworks AI, Omni, Snyk, Modal, Prophecy, CodeRabbit, Nooks. Подробные кейсы — Atlan, Omni и Nooks. Wells Fargo упомянут в FAQ как пример аккаунта, а не как клиент. Год основания, штаб-квартира и инвесторы на сайте не указаны. TechCrunch в статье 2025 года называет Sumble стартапом из Сан-Франциско. По профилю в базе CB Insights (дата публикации не указана), компания основана в 2022 году. Там же сказано, что она базируется в Сан-Франциско (Калифорния).
 
 В видимом тексте сайта юридическое лицо и адрес не указаны. По микроразметке (JSON-LD) в HTML главной страницы юридическое название компании — Sumble, Inc.; там же указан почтовый адрес: 2021 Fillmore St PMB2345, San Francisco, CA 94115, US.
 
@@ -62,10 +65,12 @@ API и MCP — по сайту. Ссылка на GitHub на сайте ест�
 
 ## Пробелы
 
-Год основания, штаб-квартира (в микроразметке есть только почтовый адрес), основатели (по сайту), стек, открытый код.
+Основатели (по сайту), стек, открытый код. Год основания (2022) подтверждён только профилем CB Insights без даты публикации; второго независимого источника нет.
 
 ## Источники
 
 1. https://sumble.com — сайт компании (проверено 10.11.2026).
 2. https://apply.workable.com/sumble-inc/ — страница вакансий, ссылка с сайта (содержимое не проверялось).
 3. https://news.ycombinator.com/item?id=50342433 — пост компании (проверено 10.11.2026).
+4. https://techcrunch.com/2025/10/22/sumble-emerges-from-stealth-with-38-5m-to-bring-ai-powered-context-to-sales-intelligence/ — статья TechCrunch, 22.10.2025: штаб-квартира (проверено 05.12.2026).
+5. https://www.cbinsights.com/company/sumble — профиль CB Insights: год основания и штаб-квартира (проверено 05.12.2026).

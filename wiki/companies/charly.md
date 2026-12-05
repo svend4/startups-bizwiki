@@ -5,7 +5,7 @@ website: https://hallocharly.de/
 sector: ["госуправление (GovTech): ИИ-ассистент для муниципалитетов и районов (по сайту)", "голосовой ИИ-ассистент (по посту)"]
 organization_type: "коммерческая компания: GmbH по импрессуму; «GovTech-стартап» — самоописание на сайте (страница вакансии)"
 founded: "2025 (по сайту: «Gegründet 2025» на главной странице)"
-headquarters: "Берлин, Германия (по импрессуму; офис у Rosenthaler Platz — по карьерной странице)"
+headquarters: "Берлин, Германия (по импрессуму; офис у Rosenthaler Platz — по карьерной странице; по статье Ostdeutsche Allgemeine, 2026)"
 technologies: ["React", "TypeScript", "PyTorch"]
 open_source:
   license: не указано
@@ -26,9 +26,10 @@ sources:
   - {url: "https://hallocharly.de/en/careers/account-executive-govtech", kind: "сайт компании (вакансия)", accessed: "2026-11-22"}
   - {url: "https://hallocharly.de/robots.txt", kind: "сайт компании (robots.txt)", accessed: "2026-11-22"}
   - {url: "https://news.ycombinator.com/item?id=50340113", kind: "пост на HN (вакансия)", accessed: "2026-11-22"}
-verification: сайт + пост
+  - {url: "https://ostdeutscheallgemeine.com/article/ki-assistent-panketal-schaltet-am-dienstag-charly-am-telefon-frei-10652329", kind: "независимая пресса: Ostdeutsche Allgemeine, 2026-11-30", accessed: "2026-12-05"}
+verification: сайт + пост + независимый источник
 unverified_claims: ["команда 9 человек (6 в разработке), стадия Seed, запуск 13 месяцев назад (в посте)", "100+ муниципалитетов и 1,4 млн жителей в 9 землях (со слов компании: сайт и пост)", "1.500+ звонков в день, две трети обращений решает Charly, 175.000+ минут (со слов компании, сайт)", "ISO 27001 для серверов и соответствие DSGVO; опыт основателей в ООН (со слов компании, сайт)"]
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 ---
 
 # Charly
@@ -39,7 +40,7 @@ last_verified: "2026-11-22"
 
 ## Кто они
 
-Юрлицо по импрессуму — Zaitgeist Innovation Group GmbH, HRB 279132 B (реестр не сверялся). Представитель по импрессуму — Dr. Niklas Sievers. По сайту компания основана в 2025 году; основатели — Dr. Niklas Sievers, Dr. Christopher Özbek и Dr. Viet Son Pham. Клиенты — муниципалитеты и районы; по сайту, Charly уже используется в 100+ муниципалитетах в 9 землях. Компания называет себя «GovTech-стартапом» (со слов компании).
+Юрлицо по импрессуму — Zaitgeist Innovation Group GmbH, HRB 279132 B (реестр не сверялся). Представитель по импрессуму — Dr. Niklas Sievers. По сайту компания основана в 2025 году; основатели — Dr. Niklas Sievers, Dr. Christopher Özbek и Dr. Viet Son Pham. Клиенты — муниципалитеты и районы; по сайту, Charly уже используется в 100+ муниципалитетах в 9 землях. Компания называет себя «GovTech-стартапом» (со слов компании). В статье Ostdeutsche Allgemeine (2026) о запуске Charly в общине Панкеталь разработчиком назван берлинский производитель Zaitgeist; это независимо подтверждает Берлин как место компании на уровне города, адрес в статье не указан.
 
 ## Чем занимаются
 
@@ -66,7 +67,7 @@ last_verified: "2026-11-22"
 
 ## Пробелы
 
-Идентичность подтверждена доменом из поста и импрессумом; реестр, пресса и репозитории не проверялись. В навигации сайта есть ссылки «Referenzen», «Fallstudien» и «Presse-Kit»; сами страницы не запрашивались. В видимом тексте главной страницы ответов FAQ нет, но в разметке страницы (FAQ-разметка) они есть, включая цену Charly_Chat. Инвесторы в тексте не указаны. robots.txt для «*» закрывает /admin и /api/; эти пути не запрашивались и на карточку не влияют.
+Идентичность подтверждена доменом из поста и импрессумом; реестр и репозитории не проверялись. Из прессы учтена одна статья (Ostdeutsche Allgemeine, 2026): она подтверждает Берлин только на уровне города и называет производителя «Zaitgeist» без полного названия юрлица. В навигации сайта есть ссылки «Referenzen», «Fallstudien» и «Presse-Kit»; сами страницы не запрашивались. В видимом тексте главной страницы ответов FAQ нет, но в разметке страницы (FAQ-разметка) они есть, включая цену Charly_Chat. Инвесторы в тексте не указаны. robots.txt для «*» закрывает /admin и /api/; эти пути не запрашивались и на карточку не влияют.
 
 ## Источники
 
@@ -78,3 +79,4 @@ last_verified: "2026-11-22"
 6. https://hallocharly.de/en/careers/account-executive-govtech — проверено 22.11.2026.
 7. https://hallocharly.de/robots.txt — проверено 22.11.2026.
 8. https://news.ycombinator.com/item?id=50340113 — пост на HN, проверено 22.11.2026.
+9. https://ostdeutscheallgemeine.com/article/ki-assistent-panketal-schaltet-am-dienstag-charly-am-telefon-frei-10652329 — независимая пресса (Ostdeutsche Allgemeine, 30.11.2026), проверено 05.12.2026.
