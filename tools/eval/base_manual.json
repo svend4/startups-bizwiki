@@ -1,5 +1,5 @@
 {
-  "_about": "Ручной поиск по 50 карточкам: пять агентов, по десять карточек каждый, читали шапки через Read и применяли 10 правил из _rules буквально, без скриптов. Соглашения (ИИ как слово или AI, отрицания, значения «не указано ...» как отсутствие данных) записаны в самих правилах и соответствуют разделу «База» в wiki/README.md. Результаты объединены по запросам. Это чтение моделью, а не разметка экспертом. Дата: 2026-11-22.",
+  "_about": "Ручной поиск по 50 карточкам: пять агентов, по десять карточек каждый, читали шапки через Read и применяли 10 правил из _rules буквально, без скриптов. Соглашения (ИИ как слово или AI, отрицания, значения «не указано ...» как отсутствие данных) записаны в самих правилах и соответствуют разделу «База» в wiki/README.md. Результаты объединены по запросам. Это чтение моделью, а не разметка экспертом. Дата: 2026-12-05.",
   "_rules": [
     "q01: поле technologies содержит строку «Solana».",
     "q02: в поле sector есть элемент, в котором «ИИ» стоит отдельным словом или в начале слова, либо встречается латинское «AI» (равнозначно «ИИ»). Подстрока внутри другого слова не считается: «технологии», «автоматизации», «химии» — не ИИ.",
@@ -20,7 +20,7 @@
       {
         "id": "chainsecurity",
         "field": "technologies",
-        "quote": "[\"Solana\"]"
+        "quote": "technologies: [\"Solana\"]"
       }
     ],
     "borderline": []
@@ -93,7 +93,7 @@
       {
         "id": "exponent",
         "field": "sector",
-        "quote": "ИИ-бухгалтерия (по посту; пресс-релиз описывает"
+        "quote": "ИИ-бухгалтерия (по посту; пресс-релиз описывает интегрированную платформу капитала"
       },
       {
         "id": "govstar",
@@ -133,12 +133,12 @@
       {
         "id": "odette-technologies",
         "field": "sector",
-        "quote": "ИИ-платформа ситуационной осведомлённости"
+        "quote": "ИИ-платформа ситуационной осведомлённости для разведки и информационных операций (по сайту и посту)"
       },
       {
         "id": "opsfleet",
         "field": "sector",
-        "quote": "облачные и ИИ-сервисы (по посту)"
+        "quote": "ИИ, данные и DevOps: агентство услуг для технологических и корпоративных компаний (по сайту)"
       },
       {
         "id": "oscilar",
@@ -219,31 +219,27 @@
     "borderline": [
       {
         "id": "baserow",
-        "note": "«автоматизации» в sector: «ии» стоит в конце слова, не в начале и не отдельным словом; по правилу не ИИ"
+        "note": "«автоматизации» в sector: «ии» стоит в конце слова, а не отдельным словом или в начале слова; по правилу не ИИ."
       },
       {
         "id": "juro",
-        "note": "В sector также есть «юридические технологии»: «технологии» оканчивается на «ии», но это часть слова, по правилу не ИИ. Совпадение juro держится на «ИИ-агенты»."
+        "note": "В sector «юридические технологии»: «ии» в конце слова «технологии» не считается (не отдельное «ИИ» и не начало слова). Совпадение есть через «ИИ-агенты»."
       },
       {
-        "id": "nirvana-robotics",
-        "note": "В sector «системы обучения роботов (по сайту)»: по смыслу близко к ИИ, но слов «ИИ» и «AI» в поле нет, по правилу не подходит."
-      },
-      {
-        "id": "starbridge",
-        "note": "«образовании» содержит «ии» внутри слова, по правилу это не ИИ; карточка попала в ids по «ИИ-агенты» в том же поле"
+        "id": "serpapi",
+        "note": "в sector «API для результатов поисковых систем»: подстроки «AI» нет (буквы A-P-I), не засчитано"
       },
       {
         "id": "uncountable",
-        "note": "в первом элементе sector слово «химии» содержит «ии» внутри слова, по правилу не ИИ; совпадение идёт по второму элементу"
-      },
-      {
-        "id": "sumble",
-        "note": "«AI/ML Engineer» стоит в hiring[].roles, а не в sector; для q02 не учитывается"
+        "note": "в первом элементе sector слово «химии» содержит «ии» внутри слова, это не ИИ; совпадение есть только по второму элементу"
       },
       {
         "id": "threatmark",
-        "note": "в sector «машинное обучение (в посте: тег Machine Learning)»: ML не равно ИИ и не равно AI, не подходит"
+        "note": "«машинное обучение» и тег «Machine Learning» не равны ИИ или AI по правилу"
+      },
+      {
+        "id": "victoriametrics",
+        "note": "ИИ упомянут только в теле карточки (Anomaly Detection), в шапке sector его нет; тело по правилам не учитывается"
       }
     ]
   },
@@ -298,42 +294,42 @@
       {
         "id": "antithesis",
         "field": "hiring[].roles",
-        "quote": "[\"Design Engineer\"]"
+        "quote": "roles: [\"Design Engineer\"]"
       },
       {
         "id": "areo",
         "field": "hiring[].roles",
-        "quote": "[\"Engineering Manager (Ruby on Rails)\", \"Robotics Engineer\"]"
+        "quote": "roles: [\"Engineering Manager (Ruby on Rails)\", \"Robotics Engineer\"]"
       },
       {
         "id": "better-stack",
         "field": "hiring[].roles",
-        "quote": "[\"/^Full-?stack Engineer$/i\"]"
+        "quote": "roles: [\"/^Full-?stack Engineer$/i\"]"
       },
       {
         "id": "chainsecurity",
         "field": "hiring[].roles",
-        "quote": "[\"Blockchain Security Engineer\", \"стажировки (interns)\"]"
+        "quote": "roles: [\"Blockchain Security Engineer\", \"стажировки (interns)\"]"
       },
       {
         "id": "coder",
         "field": "hiring[].roles",
-        "quote": "\"Senior Customer Support Engineer\""
+        "quote": "Senior Customer Support Engineer"
       },
       {
         "id": "curai-health",
         "field": "hiring[].roles",
-        "quote": "\"Sr Software Engineer, Full-Stack\""
+        "quote": "Sr Software Engineer, Full-Stack"
       },
       {
         "id": "estuary",
         "field": "hiring[].roles",
-        "quote": "\"Head of Engineering\""
+        "quote": "Head of Engineering"
       },
       {
         "id": "exponent",
         "field": "hiring[].roles",
-        "quote": "[\"Lead Engineer, AI Accounting\"]"
+        "quote": "Lead Engineer, AI Accounting"
       },
       {
         "id": "govstar",
@@ -398,7 +394,7 @@
       {
         "id": "oscilar",
         "field": "hiring[].roles",
-        "quote": "Sr./Staff Java Backend Engineer (Brazil/Poland/India)"
+        "quote": "Sr./Staff Analytics & Data Architecture Engineer (US/Canada)"
       },
       {
         "id": "paradromics",
@@ -448,7 +444,7 @@
       {
         "id": "serpapi",
         "field": "hiring[].roles",
-        "quote": "Customer Success Engineer"
+        "quote": "Junior to Senior Fullstack Engineer (несколько позиций)"
       },
       {
         "id": "sortrace",
@@ -519,23 +515,19 @@
     "borderline": [
       {
         "id": "better-stack",
-        "note": "значение роли — регулярное выражение «/^Full-?stack Engineer$/i», а не название роли; по букве правила «Engineer» стоит в начале слова, засчитано, но спорно"
+        "note": "Значение роли — текст регулярного выражения «/^Full-?stack Engineer$/i», а не название роли. По букве слово Engineer в начале слова есть, поэтому включено, но спорно."
       },
       {
         "id": "mechanize",
-        "note": "Роли «Junior SWE» и «SWE» — сокращения от Software Engineer, слова engineer в них нет, по правилу не считаются. Совпадение держится на «Research Engineer, Alignment»."
+        "note": "Роли «Junior SWE» и «SWE» — аббревиатура без слова «engineer»; по правилу не считаются. Совпадение есть через «Research Engineer, Alignment»."
       },
       {
         "id": "sudowrite",
-        "note": "в шапке роль только «Senior Mobile Developer»; «Engineer» есть лишь в теле карточки, по правилу не учитывается"
+        "note": "роль «Senior Mobile Developer»: слова Engineer нет, Developer не подходит по правилу"
       },
       {
         "id": "telli",
-        "note": "роль «Eng» — сокращение, слова «engineer» в ней нет; не подходит"
-      },
-      {
-        "id": "threatmark",
-        "note": "спорно: «Security Researcher/Engineer» — «Engineer» стоит после «/», засчитано как начало слова; сам id подходит и по «Backend Engineer [rust, python]»"
+        "note": "роль «Eng» является сокращением, слова «engineer» в начале слова нет; по правилу не подходит"
       }
     ]
   },
@@ -577,27 +569,27 @@
       {
         "id": "antithesis",
         "field": "hiring[].location",
-        "quote": "Вашингтон (DC), Лондон; удалённо или в офисе (США, Великобритания)"
+        "quote": "location: \"Вашингтон (DC), Лондон; удалённо или в офисе (США, Великобритания)\""
       },
       {
         "id": "areo",
         "field": "hiring[].location",
-        "quote": "Remote (EU) and On-Site in Bremen, Germany"
+        "quote": "location: \"Remote (EU) and On-Site in Bremen, Germany\""
       },
       {
         "id": "baserow",
         "field": "hiring[].location",
-        "quote": "REMOTE (Europe)"
+        "quote": "location: \"REMOTE (Europe)\""
       },
       {
         "id": "better-stack",
         "field": "hiring[].location",
-        "quote": "Remote (North America & Europe)"
+        "quote": "location: \"Remote (North America & Europe)\""
       },
       {
         "id": "chainsecurity",
         "field": "hiring[].location",
-        "quote": "Цюрих, Швейцария (гибрид или удалённо)"
+        "quote": "location: \"Цюрих, Швейцария (гибрид или удалённо)\""
       },
       {
         "id": "coder",
@@ -607,12 +599,12 @@
       {
         "id": "curai-health",
         "field": "hiring[].location",
-        "quote": "удалённо (США)"
+        "quote": "location: \"удалённо (США)\""
       },
       {
         "id": "estuary",
         "field": "hiring[].location",
-        "quote": "US-Based / Remote"
+        "quote": "location: \"US-Based / Remote\""
       },
       {
         "id": "govstar",
@@ -652,7 +644,7 @@
       {
         "id": "odette-technologies",
         "field": "hiring[].location",
-        "quote": "HYBRID (NC) / REMOTE (в посте)"
+        "quote": "HYBRID (NC) / REMOTE (в посте); на сайте — базирование на Восточном побережье"
       },
       {
         "id": "opsfleet",
@@ -697,7 +689,7 @@
       {
         "id": "sphinx-defense",
         "field": "hiring[].location",
-        "quote": "Remote (US Only) в шапке поста"
+        "quote": "Remote (US Only) в шапке поста; по ролям: Colorado Springs, CO; Remote"
       },
       {
         "id": "sudowrite",
@@ -733,19 +725,23 @@
     "borderline": [
       {
         "id": "exponent",
-        "note": "location «Нью-Йорк (Flatiron), гибрид, 2+ дня в офисе»: гибридный формат, слов «удал…» и «remote» нет; по правилу не подходит"
+        "note": "location «Нью-Йорк (Flatiron), гибрид, 2+ дня в офисе»: гибрид, слов «удал…» и «remote» нет; по правилу не подходит."
       },
       {
         "id": "govstar",
-        "note": "Слово «удалённо» есть в headquarters, а не в hiring[].location или hiring[].employment, поэтому не считается. Совпадение держится на location «Remote (U.S. Eastern/Central Time)»."
+        "note": "«удалённо» указано в headquarters, а не в hiring[].location или hiring[].employment, поэтому по этому полю не считается. Совпадение есть через location «Remote (U.S. Eastern/Central Time)»."
       },
       {
-        "id": "livekit",
-        "note": "Слово «remote» есть в hiring[].roles («Solutions Architect (UK, remote)»), но поле roles по правилу не проверяется. Совпадение держится на location «удалённо»."
+        "id": "middesk",
+        "note": "location «NYC или SF, гибрид (2 дня в неделю в офисе)»: гибрид не относится к правилу (нет слов «удал…» и «remote»), не подходит."
       },
       {
         "id": "odette-technologies",
-        "note": "Совпадение по слову REMOTE в location, но оно со слов поста («в посте»); в том же поле указано: на сайте — базирование на Восточном побережье."
+        "note": "слово REMOTE стоит со ссылкой «(в посте)», а сайт требует базирования на Восточном побережье и формат не упоминает; по правилу слово есть и не отрицается, засчитано, но сведения спорны"
+      },
+      {
+        "id": "serpapi",
+        "note": "location «remote-first»: remote через дефис, спорно; совпадение и так есть по employment («полностью удалённо»)"
       }
     ]
   },
@@ -761,7 +757,7 @@
       {
         "id": "charly",
         "field": "headquarters",
-        "quote": "Берлин, Германия (по импрессуму; офис у Rosenthaler Platz — по карьерной странице)"
+        "quote": "headquarters: \"Берлин, Германия (по импрессуму, 2026; офис у Rosenthaler Platz"
       },
       {
         "id": "iceye",
@@ -771,17 +767,12 @@
       {
         "id": "netbird",
         "field": "headquarters",
-        "quote": "Берлин, Германия (по сайту, страница прессы)"
+        "quote": "Берлин, Германия (сайт, страница прессы, 2026; Tech.eu, 2024 и 2026)"
       },
       {
         "id": "prior-labs",
         "field": "hiring[].location",
         "quote": "Берлин, Фрайбург, Нью-Йорк (ONSITE)"
-      },
-      {
-        "id": "telli",
-        "field": "headquarters",
-        "quote": "Берлин-Митте, Берлин (страница карьеры: «Our HQ is in Berlin-Mitte»)"
       },
       {
         "id": "telli",
@@ -792,102 +783,46 @@
     "borderline": [
       {
         "id": "charly",
-        "note": "в hiring[].location «ONSITE Berlin, Germany» — латинское Berlin, по правилу не считается; совпадение есть через headquarters"
+        "note": "hiring[].location «ONSITE Berlin, Germany»: латинское Berlin по правилу не считается; совпадение есть по headquarters."
       },
       {
         "id": "livekit",
-        "note": "В hiring[].location есть «Германия», но не «Берлин» (город не назван), по правилу не совпадает."
+        "note": "В location «UK и Германия (удалённо)» указана Германия, а не Берлин; не подходит."
       },
       {
         "id": "namespace",
-        "note": "В headquarters перечислена «Германия» среди локаций вакансий, но не «Берлин», по правилу не совпадает."
+        "note": "В headquarters перечислена «Германия» без Берлина; не подходит."
       },
       {
         "id": "prior-labs",
-        "note": "Засчитано по букве правила (есть и в headquarters, и в hiring[].location), но в headquarters, где значение «не указано в собранных источниках», Берлин назван местом работы из поста, а не штаб-квартирой."
+        "note": "в headquarters Берлин назван только как место найма из поста; штаб-квартира там Фрайбург; засчитано по hiring[].location"
       },
       {
         "id": "telli",
-        "note": "латинское «Berlin-Mitte» внутри цитаты headquarters само по себе не считается; совпадение держится на кириллическом «Берлин» в headquarters и в hiring[].location"
+        "note": "латинские «Berlin-Mitte» и «Berlin-based» в headquarters сами по себе не считаются; совпадение держится на кириллическом «Берлин»"
       }
     ]
   },
   "q06": {
     "ids": [
-      "antithesis",
       "baserow",
-      "better-stack",
-      "chainsecurity",
-      "charly",
-      "curai-health",
       "estuary",
-      "mechanize",
-      "middesk",
-      "modash",
       "namespace",
       "nirvana-robotics",
-      "oscilar",
-      "paradromics",
-      "proxima-fusion",
       "radar-labs",
-      "sentilink",
-      "sortrace",
       "special",
-      "sudowrite",
-      "sunsave",
-      "tandem-health",
       "thankly"
     ],
     "evidence": [
       {
-        "id": "antithesis",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
         "id": "baserow",
         "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "better-stack",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "chainsecurity",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "charly",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "curai-health",
-        "field": "verification",
-        "quote": "сайт + пост"
+        "quote": "verification: сайт + пост"
       },
       {
         "id": "estuary",
         "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "mechanize",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "middesk",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "modash",
-        "field": "verification",
-        "quote": "сайт + пост"
+        "quote": "verification: сайт + пост"
       },
       {
         "id": "namespace",
@@ -900,52 +835,12 @@
         "quote": "сайт + пост"
       },
       {
-        "id": "oscilar",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "paradromics",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "proxima-fusion",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
         "id": "radar-labs",
         "field": "verification",
         "quote": "сайт + пост"
       },
       {
-        "id": "sentilink",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "sortrace",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
         "id": "special",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "sudowrite",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "sunsave",
-        "field": "verification",
-        "quote": "сайт + пост"
-      },
-      {
-        "id": "tandem-health",
         "field": "verification",
         "quote": "сайт + пост"
       },
@@ -957,36 +852,120 @@
     ],
     "borderline": [
       {
-        "id": "livekit",
-        "note": "verification = «сайт» без «+ пост», не совпадает."
+        "id": "antithesis",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
       },
       {
-        "id": "mastra",
-        "note": "verification = «сайт» без «+ пост», не совпадает."
+        "id": "better-stack",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
+      },
+      {
+        "id": "charly",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
+      },
+      {
+        "id": "chainsecurity",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
+      },
+      {
+        "id": "coder",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
+      },
+      {
+        "id": "curai-health",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
+      },
+      {
+        "id": "exponent",
+        "note": "Значение «сайт + пост + независимый источник» длиннее строки «сайт + пост»; точного равенства нет."
+      },
+      {
+        "id": "iceye",
+        "note": "verification «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно; не подходит."
+      },
+      {
+        "id": "juro",
+        "note": "verification «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно; не подходит."
+      },
+      {
+        "id": "mechanize",
+        "note": "verification «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно; не подходит."
       },
       {
         "id": "middesk",
-        "note": "Значение в шапке взято в YAML-кавычки. Сама строка после разбора точно «сайт + пост», засчитано."
+        "note": "verification «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно; не подходит."
+      },
+      {
+        "id": "modash",
+        "note": "verification «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно; не подходит."
+      },
+      {
+        "id": "netbird",
+        "note": "verification длиннее: «сайт + пост + независимый источник», точного равенства нет"
+      },
+      {
+        "id": "opsfleet",
+        "note": "«сайт + пост + независимый источник», точного равенства нет"
+      },
+      {
+        "id": "oscilar",
+        "note": "«сайт + пост + независимый источник», точного равенства нет"
+      },
+      {
+        "id": "paradromics",
+        "note": "«сайт + пост + независимый источник», точного равенства нет"
       },
       {
         "id": "piramidal",
-        "note": "verification «сайт + пост + доска вакансий» — не точная строка «сайт + пост», по правилу не совпадает."
+        "note": "«сайт + пост + доска вакансий», точного равенства нет"
+      },
+      {
+        "id": "proxima-fusion",
+        "note": "«сайт + пост + независимый источник», точного равенства нет"
+      },
+      {
+        "id": "rootly",
+        "note": "verification «сайт + пост + независимый источник» шире точной строки «сайт + пост»"
+      },
+      {
+        "id": "sentilink",
+        "note": "verification «сайт + пост + независимый источник» шире точной строки «сайт + пост»"
+      },
+      {
+        "id": "serpapi",
+        "note": "verification «сайт + пост + независимый источник» шире точной строки «сайт + пост»"
+      },
+      {
+        "id": "sortrace",
+        "note": "verification «сайт + пост + независимый источник» шире точной строки «сайт + пост»"
       },
       {
         "id": "starbridge",
-        "note": "«сайт + пост + доска вакансий» содержит «сайт + пост», но не равно ему точно"
+        "note": "verification «сайт + пост + доска вакансий» шире точной строки «сайт + пост»"
       },
       {
-        "id": "sumble",
-        "note": "verification = «сайт», без «+ пост»: не равно строке «сайт + пост»"
+        "id": "sudowrite",
+        "note": "verification «сайт + пост + независимый источник» шире точной строки «сайт + пост»"
       },
       {
-        "id": "victoriametrics",
-        "note": "verification = «сайт», без «+ пост»: не равно строке «сайт + пост»"
+        "id": "sunsave",
+        "note": "значение «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно"
       },
       {
-        "id": "zed-industries",
-        "note": "verification = «сайт», без «+ пост»: не равно строке «сайт + пост»"
+        "id": "tandem-health",
+        "note": "значение «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно"
+      },
+      {
+        "id": "telli",
+        "note": "значение «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно"
+      },
+      {
+        "id": "threatmark",
+        "note": "значение «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно"
+      },
+      {
+        "id": "uncountable",
+        "note": "значение «сайт + пост + независимый источник» содержит «сайт + пост», но не равно ему точно"
       }
     ]
   },
@@ -1001,7 +980,7 @@
       {
         "id": "baserow",
         "field": "open_source.license",
-        "quote": "MIT для большей части кода (по сайту: «Open source (MIT license)»"
+        "quote": "license: \"MIT для большей части кода (по сайту: «Open source (MIT license)»"
       },
       {
         "id": "mastra",
@@ -1022,39 +1001,39 @@
     "borderline": [
       {
         "id": "baserow",
-        "note": "лицензия указана «для большей части кода» и по репозиторию не проверена; по правилу значение есть и не начинается с «не указано», засчитано"
+        "note": "Лицензия указана, но как «MIT для большей части кода»; по репозиторию не проверено. По букве правила совпадает."
       },
       {
         "id": "livekit",
-        "note": "license = «не указано в собранных источниках (фреймворк открытый)»: начинается с «не указано», по правилу лицензии нет."
-      },
-      {
-        "id": "namespace",
-        "note": "Засчитано по правилу. Лицензия взята из структурированных данных главной страницы, репозиторий и файл лицензии не проверялись."
-      },
-      {
-        "id": "netbird",
-        "note": "Совпадение по правилу, но значение спорное: в самой шапке отмечено расхождение (BSD-3 на главной, BSD-3 / AGPLv3 на странице прессы)."
+        "note": "license «не указано в собранных источниках (фреймворк открытый)» начинается с «не указано»; по правилу лицензии нет, несмотря на открытый фреймворк."
       },
       {
         "id": "prior-labs",
-        "note": "license «не указано в собранных источниках» — по правилу означает отсутствие лицензии, не совпадает."
+        "note": "значение начинается с «не указано» («не указано на сайте компании и в посте на HN…»), по правилу лицензии нет"
+      },
+      {
+        "id": "netbird",
+        "note": "в источниках расхождение (BSD-3 на сайте, BSD-3 / AGPLv3 в прессе); значение заполнено, засчитано"
       },
       {
         "id": "reducto",
-        "note": "«не указано в собранных источниках» означает отсутствие лицензии; ссылка на GitHub SDK стоит в repository, а не в license"
+        "note": "license «не указано в собранных источниках» начинается с «не указано»; ссылка на GitHub в repository к license не относится"
       },
       {
         "id": "sphinx-defense",
-        "note": "«не указано (на сайте продукты названы проприетарными)» означает отсутствие лицензии; упоминание проприетарности лицензией не является"
+        "note": "license «не указано (на сайте продукты названы проприетарными)» начинается с «не указано»"
+      },
+      {
+        "id": "sumble",
+        "note": "license «не указано на сайте» начинается с «не указано», лицензии нет"
       },
       {
         "id": "victoriametrics",
-        "note": "repository указан (github.com/VictoriaMetrics/VictoriaMetrics), но license = «не указано в собранных источниках»: лицензии нет"
+        "note": "license «не указано в собранных источниках» означает отсутствие лицензии, хотя repository указан (github.com/VictoriaMetrics/VictoriaMetrics)"
       },
       {
         "id": "zed-industries",
-        "note": "repository указан (github.com/zed-industries/zed), но license = «не указано в собранных источниках»: лицензии нет"
+        "note": "license «не указано в собранных источниках» означает отсутствие лицензии, хотя repository указан (github.com/zed-industries/zed)"
       }
     ]
   },
@@ -1080,12 +1059,12 @@
       {
         "id": "curai-health",
         "field": "hiring[].salary_in_post",
-        "quote": "$175–210 тыс. (Full-Stack и Agentic AI); $150–180 тыс. (Marketing Platform)"
+        "quote": "salary_in_post: \"$175–210 тыс. (Full-Stack и Agentic AI); $150–180 тыс. (Marketing Platform)\""
       },
       {
         "id": "exponent",
         "field": "hiring[].salary_in_post",
-        "quote": "$160k–$200k + equity"
+        "quote": "salary_in_post: \"$160k–$200k + equity\""
       },
       {
         "id": "juro",
@@ -1100,7 +1079,7 @@
       {
         "id": "mechanize",
         "field": "hiring[].salary_in_post",
-        "quote": "Junior SWE ($300k + equity + bonus), SWE ($350k + equity + bonus)"
+        "quote": "Junior SWE ($300k + equity + bonus)"
       },
       {
         "id": "middesk",
@@ -1115,7 +1094,7 @@
       {
         "id": "nirvana-robotics",
         "field": "hiring[].salary_in_post",
-        "quote": "Mechanical Engineer ($230K-$260K); Electrical Engineer ($220K-$250K)"
+        "quote": "Mechanical Engineer ($230K-$260K); Electrical Engineer ($220K-$250K); Robotic Controls Engineer ($270K-$300K)"
       },
       {
         "id": "piramidal",
@@ -1156,47 +1135,77 @@
     "borderline": [
       {
         "id": "baserow",
-        "note": "salary_in_post «не указано (в посте: «competitive salary», сумма не названа)» начинается с «не указано», зарплаты нет"
+        "note": "«не указано (в посте: «competitive salary», сумма не названа)»: по правилу зарплаты нет."
       },
       {
         "id": "charly",
-        "note": "salary_in_post «не указано (в посте: «Base+Variable», суммы нет)» начинается с «не указано», зарплаты нет"
+        "note": "«не указано (в посте: «Base+Variable», суммы нет)»: по правилу зарплаты нет."
       },
       {
         "id": "govstar",
-        "note": "salary_in_post начинается с «не указано». В тексте сказано, что вознаграждение зависит от опыта, но сумма не названа, поэтому не засчитано."
+        "note": "salary_in_post «не указано (… вознаграждение зависит от опыта; сумма не названа)»: суммы нет, по правилу не считается."
       },
       {
         "id": "posthog",
-        "note": "salary_in_post «не указано (в посте упомянут публичный калькулятор компенсации; сумм нет)» начинается с «не указано», по правилу зарплаты нет."
+        "note": "значение начинается с «не указано» («…сумм нет»), по правилу зарплаты нет"
+      },
+      {
+        "id": "nirvana-robotics",
+        "note": "вилки по ролям помечены в unverified_claims как непроверенные; поле salary_in_post заполнено, засчитано"
       },
       {
         "id": "sortrace",
-        "note": "«не указано (сумма не названа; ...)» означает отсутствие зарплаты; «equity/options possible» суммой не является"
+        "note": "salary_in_post «не указано (сумма не названа; ...)» начинается с «не указано»; equity/options без суммы не считаются"
       }
     ]
   },
   "q09": {
     "ids": [
       "chainsecurity",
-      "sentilink"
+      "coder",
+      "curai-health",
+      "sentilink",
+      "serpapi"
     ],
     "evidence": [
       {
         "id": "chainsecurity",
         "field": "founded",
-        "quote": "работает с 2017 года (сайт: «Since 2017»); дата основания не указана"
+        "quote": "founded: \"2017 (Startupticker.ch, 2019; сайт компании, 2026: «Since 2017»)\""
+      },
+      {
+        "id": "coder",
+        "field": "founded",
+        "quote": "founded: \"2017 (по профилю Contrary Research, 2026"
+      },
+      {
+        "id": "curai-health",
+        "field": "founded",
+        "quote": "founded: \"2017 (профиль Dealroom, проверен в 2026; по статье MedCity News, 2020)\""
       },
       {
         "id": "sentilink",
         "field": "founded",
-        "quote": "2017 (по сайту: «SentiLink was launched in 2017»)"
+        "quote": "2017 (по сайту, 2026: «SentiLink was launched in 2017»"
+      },
+      {
+        "id": "serpapi",
+        "field": "founded",
+        "quote": "2017 (профили Sacra и CB Insights, год публикации не указан"
       }
     ],
     "borderline": [
       {
-        "id": "chainsecurity",
-        "note": "«2017» стоит в значении «работает с 2017 года», а дата основания прямо не указана; по букве правила поле содержит «2017», засчитано, но спорно"
+        "id": "uncountable",
+        "note": "founded «2016 (по статье MIT News, 2021)»: в поле 2016, не 2017"
+      },
+      {
+        "id": "threatmark",
+        "note": "founded «2015 (по сайту компании, 2026; по статье The Recursive, 2026)»: в поле 2015, не 2017"
+      },
+      {
+        "id": "victoriametrics",
+        "note": "в founded только период авторских прав 2019–2026, это не дата основания; 2017 нет"
       }
     ]
   },
@@ -1231,7 +1240,7 @@
       {
         "id": "areo",
         "field": "hiring[].location",
-        "quote": "Remote (EU) and On-Site in Bremen, Germany"
+        "quote": "location: \"Remote (EU) and On-Site in Bremen, Germany\""
       },
       {
         "id": "better-stack",
@@ -1241,7 +1250,7 @@
       {
         "id": "better-stack",
         "field": "hiring[].location",
-        "quote": "Remote (North America & Europe)"
+        "quote": "location: \"Remote (North America & Europe)\""
       },
       {
         "id": "coder",
@@ -1261,7 +1270,7 @@
       {
         "id": "curai-health",
         "field": "hiring[].location",
-        "quote": "удалённо (США)"
+        "quote": "location: \"удалённо (США)\""
       },
       {
         "id": "estuary",
@@ -1271,7 +1280,7 @@
       {
         "id": "estuary",
         "field": "hiring[].location",
-        "quote": "US-Based / Remote"
+        "quote": "location: \"US-Based / Remote\""
       },
       {
         "id": "govstar",
@@ -1326,17 +1335,17 @@
       {
         "id": "odette-technologies",
         "field": "sector",
-        "quote": "ИИ-платформа ситуационной осведомлённости"
+        "quote": "ИИ-платформа ситуационной осведомлённости для разведки и информационных операций (по сайту и посту)"
       },
       {
         "id": "odette-technologies",
         "field": "hiring[].location",
-        "quote": "HYBRID (NC) / REMOTE (в посте)"
+        "quote": "HYBRID (NC) / REMOTE (в посте); на сайте — базирование на Восточном побережье"
       },
       {
         "id": "opsfleet",
         "field": "sector",
-        "quote": "облачные и ИИ-сервисы (по посту)"
+        "quote": "ИИ, данные и DevOps: агентство услуг для технологических и корпоративных компаний (по сайту)"
       },
       {
         "id": "opsfleet",
@@ -1416,60 +1425,92 @@
     ],
     "borderline": [
       {
-        "id": "baserow",
-        "note": "q02 не выполнено: «автоматизации» содержит «ии» внутри слова; q04 выполнено (REMOTE), но вместе с q02 не совпадает"
-      },
-      {
         "id": "charly",
-        "note": "q02 выполнено (ИИ-ассистент), q04 нет: location «ONSITE Berlin, Germany»"
+        "note": "В sector есть ИИ (q02 выполнено), но location «ONSITE Berlin, Germany» не говорит об удалённой работе; q04 не выполнено."
       },
       {
         "id": "exponent",
-        "note": "q02 выполнено (ИИ-бухгалтерия), q04 нет: location «гибрид, 2+ дня в офисе»"
+        "note": "В sector есть ИИ (q02 выполнено), но location «гибрид, 2+ дня в офисе» без слов «удал…» и «remote»; q04 не выполнено."
+      },
+      {
+        "id": "baserow",
+        "note": "В location есть REMOTE (q04 выполнено), но в sector только «автоматизации», это не ИИ; q02 не выполнено."
       },
       {
         "id": "lumen-labs",
-        "note": "q02 выполнено («ИИ для физического мира»), но q04 нет: вакансии очные (employment «полная занятость (Full-time), очно (ONSITE)», location «Сан-Франциско, Калифорния (в посте)»)."
+        "note": "В sector есть «ИИ», но location «Сан-Франциско, Калифорния (в посте)» и employment «очно (ONSITE)»: удалённо нет."
       },
       {
         "id": "mechanize",
-        "note": "q02 выполнено («ИИ-агенты»), но q04 нет: location «San Francisco, CA (Onsite)», в employment слов remote или удал нет."
+        "note": "В sector есть «ИИ-агенты», но location «San Francisco, CA (Onsite)»: удалённо нет."
+      },
+      {
+        "id": "livekit",
+        "note": "В location есть «удалённо», но в sector нет «ИИ» и «AI» (только «инфраструктура для голосовых и видеоагентов»)."
+      },
+      {
+        "id": "modash",
+        "note": "В location есть «удалённо (Европа)», но в sector нет «ИИ» и «AI»."
       },
       {
         "id": "piramidal",
-        "note": "Выполнено только q02 (sector «ИИ-модели для данных ЭЭГ»); q04 не выполнено: location «Нью-Йорк, NY (по посту)», employment «не указано»."
+        "note": "совпадает q02 («ИИ-модели для данных ЭЭГ»), но не q04: location «Нью-Йорк, NY (по посту)», employment «не указано»"
       },
       {
         "id": "prior-labs",
-        "note": "Выполнено только q02 («ИИ-исследования»); q04 не выполнено: location «Берлин, Фрайбург, Нью-Йорк (ONSITE)», удалённого формата нет."
+        "note": "совпадает q02 («ИИ-исследования»), но не q04: location «Берлин, Фрайбург, Нью-Йорк (ONSITE)», удалёнки нет"
       },
       {
         "id": "posthog",
-        "note": "Выполнено только q04 («полностью удалённо»); q02 не выполнено: в sector нет «ИИ» и «AI» (продуктовая аналитика)."
+        "note": "совпадает q04 («полностью удалённо»), но не q02: в sector нет ИИ и AI"
       },
       {
-        "id": "sumble",
-        "note": "q04 да (Remote (US)), q02 нет: в sector нет ИИ и AI"
+        "id": "radar-labs",
+        "note": "удалённо есть, но в sector нет ИИ: одно из двух условий"
       },
       {
-        "id": "threatmark",
-        "note": "q04 да (удалённо), q02 нет: «машинное обучение / Machine Learning» в sector не является ИИ или AI"
+        "id": "reducto",
+        "note": "ИИ в sector есть; в location «San Francisco (ONSITE)» и employment remote нет"
       },
       {
-        "id": "victoriametrics",
-        "note": "q04 да (удалённо), q02 нет: в sector нет ИИ и AI"
+        "id": "serpapi",
+        "note": "удалённо есть, но в sector «API» — не «AI»"
+      },
+      {
+        "id": "special",
+        "note": "ИИ в sector есть; location «Нью-Йорк (NYC)», remote нет"
+      },
+      {
+        "id": "sphinx-defense",
+        "note": "Remote в location есть, но в sector нет ИИ"
+      },
+      {
+        "id": "starbridge",
+        "note": "ИИ в sector есть; location «NYC (очно)», remote нет"
       },
       {
         "id": "tandem-health",
-        "note": "q02 да, q04 нет: location «On-site in Stockholm, Sweden», удалённой работы нет"
+        "note": "q02 выполняется (ИИ в sector), q04 нет: location «On-site in Stockholm, Sweden», employment «Full time»"
       },
       {
         "id": "telli",
-        "note": "q02 да, q04 нет: location «Берлин», удалённой работы нет"
+        "note": "q02 выполняется, q04 нет: location «Берлин», employment «не указано»"
       },
       {
         "id": "uncountable",
-        "note": "q02 да, q04 нет: location «NY, SF, London (UK) & Toronto (CA) (In-Person)», работа очная"
+        "note": "q02 выполняется, q04 нет: location «NY, SF, London (UK) & Toronto (CA) (In-Person)»"
+      },
+      {
+        "id": "sumble",
+        "note": "q04 выполняется («Remote (US)»), q02 нет: в sector нет ИИ или AI"
+      },
+      {
+        "id": "threatmark",
+        "note": "q04 выполняется («удалённо»), q02 нет: «машинное обучение» не является ИИ по правилу"
+      },
+      {
+        "id": "victoriametrics",
+        "note": "q04 выполняется («удалённо»), q02 нет: ИИ упомянут только в теле карточки"
       }
     ]
   }
